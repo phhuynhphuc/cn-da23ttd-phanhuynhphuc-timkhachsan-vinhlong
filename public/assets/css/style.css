@@ -1,0 +1,325 @@
+/* =============================================
+   KháchSạn VĩnhLong – style.css
+   ============================================= */
+
+:root {
+  --primary:  #1a6fc4;
+  --primary-dark: #1258a0;
+  --accent:   #f7a600;
+  --green:    #17a86a;
+  --dark:     #1e2a3a;
+  --light-bg: #f4f7fb;
+  --card-shadow: 0 4px 20px rgba(0,0,0,.08);
+  --radius:   14px;
+}
+
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+body {
+  min-width: 320px;
+  font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  font-weight: 400;
+  background: #f4f7fb;
+  color: #2c3e50;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+body, button, input, select, textarea { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; }
+img { max-width: 100%; }
+.container { width: min(100% - 32px, 1200px); }
+section { scroll-margin-top: 84px; }
+
+/* Layout consistency */
+.row.g-4 { --bs-gutter-x: 1.5rem; --bs-gutter-y: 1.5rem; }
+.hotel-card { display: flex; flex-direction: column; }
+.hotel-card .card-body { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.hotel-card .img-wrap { height: auto; aspect-ratio: 16 / 10; flex: 0 0 auto; }
+.hotel-card .img-wrap img { display: block; object-fit: cover; object-position: center; }
+.hotel-card .location { min-height: 2.5em; line-height: 1.35; }
+.hotel-card .hotel-name { min-height: 2.8em; line-height: 1.4; }
+.category-card { min-height: 170px; height: 100%; }
+.section-heading { line-height: 1.45; }
+.section-heading h2 { line-height: 1.3; }
+.hero-section .text-white-75 { color: rgba(255,255,255,.82) !important; }
+
+/* Reliable spacing for destination photo tiles */
+.destination-grid, .area-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 18px; }
+.destination-tile { min-width: 0; min-height: 210px; overflow: hidden; border-radius: 14px; position: relative; }
+.destination-tile img { width: 100%; height: 100%; min-height: 210px; display: block; object-fit: cover; }
+
+
+/* Navbar */
+.navbar-brand { font-size: 1.3rem; letter-spacing: -.3px; }
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, #1258a0 0%, #1a6fc4 50%, #1fa3d2 100%);
+  padding: 80px 0 60px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600') center/cover no-repeat;
+  opacity: .12;
+}
+.hero-section .container { position: relative; z-index: 1; }
+.hero-section h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.15; }
+
+/* Search box trên hero */
+.hero-search-box {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  box-shadow: 0 8px 40px rgba(0,0,0,.18);
+  margin-top: 28px;
+}
+.hero-search-box .form-control,
+.hero-search-box .form-select {
+  border-radius: 8px;
+  border: 1.5px solid #dce3ed;
+  font-size: .95rem;
+  padding: .55rem .9rem;
+  transition: border-color .2s;
+}
+.hero-search-box .form-control:focus,
+.hero-search-box .form-select:focus { border-color: var(--primary); box-shadow: none; }
+
+/* Stats hero */
+.hero-stats span { font-size: .88rem; font-weight: 600; }
+
+/* Category cards */
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 28px 16px;
+  text-decoration: none;
+  color: var(--dark);
+  box-shadow: var(--card-shadow);
+  transition: transform .2s, box-shadow .2s;
+  border: 2px solid transparent;
+}
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(26,111,196,.18);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.category-card .icon { font-size: 2.4rem; margin-bottom: 10px; line-height: 1; }
+.category-card .name { font-weight: 700; font-size: .95rem; }
+.category-card .count { font-size: .78rem; color: #888; margin-top: 3px; }
+
+/* Hotel card */
+.hotel-card {
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: transform .2s, box-shadow .2s;
+  border: none;
+  height: 100%;
+}
+.hotel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 36px rgba(0,0,0,.14);
+}
+.hotel-card .img-wrap {
+  position: relative;
+  overflow: hidden;
+  height: 210px;
+}
+.hotel-card .img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform .4s;
+}
+.hotel-card:hover .img-wrap img { transform: scale(1.06); }
+.hotel-card .badge-type {
+  position: absolute; top: 12px; left: 12px;
+  background: var(--primary); color: #fff;
+  font-size: .72rem; font-weight: 700;
+  padding: 3px 10px; border-radius: 20px;
+}
+.hotel-card .badge-star {
+  position: absolute; top: 12px; right: 12px;
+  background: rgba(0,0,0,.55); color: #f7a600;
+  font-size: .78rem; padding: 3px 8px; border-radius: 20px;
+}
+.hotel-card .card-body { padding: 16px; }
+.hotel-card .hotel-name {
+  font-weight: 700; font-size: 1.02rem;
+  color: var(--dark); text-decoration: none;
+  display: -webkit-box; -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical; overflow: hidden;
+}
+.hotel-card .hotel-name:hover { color: var(--primary); }
+.hotel-card .location { font-size: .8rem; color: #888; }
+.hotel-card .rating-row { display: flex; align-items: center; gap: 6px; margin: 6px 0; }
+.hotel-card .rating-score {
+  background: var(--green); color: #fff;
+  font-size: .82rem; font-weight: 700;
+  padding: 2px 8px; border-radius: 6px;
+}
+.hotel-card .rating-count { font-size: .78rem; color: #888; }
+.hotel-card .price { font-size: 1.15rem; font-weight: 800; color: var(--primary); }
+.hotel-card .price small { font-size: .72rem; color: #888; font-weight: 400; }
+
+/* Map section */
+.map-section { border-radius: var(--radius); overflow: hidden; box-shadow: var(--card-shadow); }
+#main-map, #search-map, #detail-map { height: 420px; }
+
+/* Detail page */
+.detail-gallery { border-radius: var(--radius); overflow: hidden; position: relative; }
+.detail-gallery .main-img { height: 420px; object-fit: cover; width: 100%; }
+.detail-gallery .thumb-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 6px; }
+.detail-gallery .thumb-grid img { height: 205px; object-fit: cover; width: 100%; border-radius: 4px; }
+
+.rating-badge {
+  background: var(--green); color: #fff;
+  font-weight: 800; font-size: 1.3rem;
+  padding: 8px 16px; border-radius: 10px;
+  display: inline-block;
+}
+
+.amenity-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #eef4ff; color: var(--primary);
+  border-radius: 8px; padding: 6px 14px;
+  font-size: .85rem; font-weight: 500;
+  margin: 4px 2px;
+}
+
+/* Suggestion card */
+.suggest-card {
+  display: flex; gap: 14px; background: #fff;
+  border-radius: 10px; overflow: hidden;
+  box-shadow: var(--card-shadow); padding: 0;
+  transition: box-shadow .2s;
+  text-decoration: none; color: inherit;
+}
+.suggest-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,.14); }
+.suggest-card img { width: 110px; height: 90px; object-fit: cover; flex-shrink: 0; }
+.suggest-card .sc-body { padding: 10px 14px 10px 0; }
+.suggest-card .sc-name { font-weight: 700; font-size: .92rem; }
+.suggest-card .sc-area { font-size: .78rem; color: #888; }
+.suggest-card .sc-price { font-weight: 800; color: var(--primary); font-size: .95rem; }
+
+/* Filter sidebar */
+.filter-sidebar {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+  position: sticky;
+  top: 80px;
+}
+.filter-sidebar .filter-title { font-weight: 700; font-size: 1.05rem; margin-bottom: 16px; }
+
+/* Admin */
+.admin-sidebar { min-height: calc(100vh - 56px); background: var(--dark); width: 240px; }
+.admin-sidebar .nav-link { color: rgba(255,255,255,.75); font-size: .9rem; padding: .55rem 1.2rem; border-radius: 8px; }
+.admin-sidebar .nav-link:hover, .admin-sidebar .nav-link.active { background: rgba(255,255,255,.1); color: #fff; }
+.admin-sidebar .sidebar-brand { padding: 1.2rem; font-weight: 800; font-size: 1.1rem; color: #fff; border-bottom: 1px solid rgba(255,255,255,.1); }
+.admin-content { flex: 1; padding: 28px; background: #f4f7fb; }
+
+/* Stars */
+.stars { color: var(--accent); letter-spacing: 1px; }
+.stars-empty { color: #e0e0e0; }
+
+/* Pagination */
+.pagination .page-link { border-radius: 8px !important; margin: 0 2px; font-weight: 600; }
+.pagination .page-item.active .page-link { background: var(--primary); border-color: var(--primary); }
+
+/* Badge khu vuc */
+.area-badge {
+  display: inline-block;
+  background: linear-gradient(135deg,var(--primary),#1fa3d2);
+  color:#fff; border-radius:20px;
+  padding:3px 12px; font-size:.75rem; font-weight:700;
+}
+
+/* Review */
+.review-card {
+  background: #f8faff;
+  border-left: 3px solid var(--primary);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+}
+.review-author { font-weight: 700; }
+.review-date { font-size: .78rem; color: #aaa; }
+
+/* Section heading */
+.section-heading { margin-bottom: 2rem; }
+.section-heading .eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--primary); }
+.section-heading h2 { font-weight: 800; font-size: 1.9rem; margin-top: 4px; }
+
+/* Footer links */
+.footer-links a { color: rgba(255,255,255,.5); text-decoration: none; display: block; margin-bottom: 6px; }
+.footer-links a:hover { color: var(--accent); }
+
+/* Form auth */
+.auth-card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 40px rgba(0,0,0,.1);
+  padding: 40px;
+  max-width: 440px;
+  margin: 60px auto;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .container { width: min(100% - 28px, 760px); }
+  .admin-sidebar { width: 210px; }
+  .admin-content { padding: 22px; }
+}
+
+@media (max-width: 767.98px) {
+  body { font-size: 14px; }
+  .container { width: min(100% - 24px, 100%); padding-left: 0; padding-right: 0; }
+  .hero-section { padding: 42px 0 34px; }
+  .hero-section h1 { font-size: clamp(1.8rem, 8vw, 2.4rem); line-height: 1.2; }
+  .hero-stats { gap: 12px !important; flex-wrap: wrap; }
+  .hero-stats span { font-size: .78rem; }
+  .hero-search-box { padding: 16px; margin-top: 18px; }
+  .section-heading { margin-bottom: 1.25rem; }
+  .section-heading h2 { font-size: 1.45rem; }
+  .row.g-4 { --bs-gutter-x: 1rem; --bs-gutter-y: 1rem; }
+  .hotel-card .img-wrap { aspect-ratio: 16 / 10; height: auto; }
+  .hotel-card .card-body { padding: 14px; }
+  .hotel-card .hotel-name { font-size: .96rem; }
+  .hotel-card .price { font-size: 1rem; }
+  .category-card { min-height: 145px; padding: 18px 10px; }
+  #main-map, #search-map, #detail-map { height: 300px; }
+  .detail-gallery .main-img { height: 280px; }
+  .detail-gallery .thumb-grid { display: none; }
+  .admin-sidebar { width: 100%; min-height: auto; }
+  .admin-content { padding: 16px; min-width: 0; }
+  .auth-card { padding: 26px 20px; margin: 32px auto; }
+  .suggest-card img { width: 96px; height: 84px; }
+}
+
+@media (max-width: 480px) {
+  .hero-search-box .col-6 { width: 100%; }
+  .hero-stats span { width: calc(50% - 8px); }
+  .hotel-card .location { font-size: .75rem; }
+  .hotel-card .rating-row { flex-wrap: wrap; gap: 4px; }
+  .hotel-card .rating-count { font-size: .72rem; }
+  .hotel-card .price { font-size: .95rem; }
+  .hotel-card .price small { display: block; margin-left: 0 !important; }
+  .hotel-card .btn { font-size: .75rem; padding: .35rem .55rem; }
+  .detail-gallery .main-img { height: 230px; }
+  .footer .col-lg-2, .footer .col-lg-4 { margin-bottom: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

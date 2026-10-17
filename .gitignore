@@ -1,0 +1,28 @@
+# Kilo local workspace state
+.kilo/
+/kilo.json
+
+# Duplicate source copy; canonical proposal is in thesis/doc/
+/110123159_PhanHuynhPhuc_DecuongCN.docx
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+config/local.php
+
+# Runtime data and generated uploads
+storage/
+public/uploads/*
+!public/uploads/.gitkeep
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary and log files
+*.log
+*.tmp
+*.cache
