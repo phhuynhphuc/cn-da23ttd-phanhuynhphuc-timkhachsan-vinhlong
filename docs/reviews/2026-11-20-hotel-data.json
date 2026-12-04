@@ -1,0 +1,1098 @@
+{
+  "audit_date": "2026-11-20",
+  "scope": {
+    "workspace": "D:\\0 DoAnChuyenNganh\\doanchuyengnah",
+    "url": "http://127.0.0.1:8021/",
+    "database": "vinhlong_hotel",
+    "purpose": "Read-only audit snapshot; not an import seed or verified hotel dataset"
+  },
+  "summary": {
+    "hotels": 12,
+    "public_hotels": 12,
+    "unknown_prices": 11,
+    "placeholder_phones": 12,
+    "missing_email": 12,
+    "missing_website": 12,
+    "main_images": 11,
+    "gallery_rows": 17,
+    "local_image_files": 31,
+    "unique_image_hashes": 25,
+    "raw_listings": 28,
+    "raw_photo_references": 224,
+    "raw_distinct_photo_urls": 56
+  },
+  "duplicate_images": [
+    {
+      "sha256": "014b8722e3cf372efb70228bdeb983545a7825b4f7f41a9079be955fcc93bba9",
+      "files": [
+        "grand-hotel-mekong_1.jpg",
+        "ks-sai-gon-vinh-long_2.jpg"
+      ]
+    },
+    {
+      "sha256": "c18aa7be9574f3e4139bbb38a9290e39be8b1e711bad909a60857d8baa4d3535",
+      "files": [
+        "ks-phuoc-thanh-iv_1.jpg",
+        "one-hotel_1.jpg"
+      ]
+    },
+    {
+      "sha256": "e218635d953284b35a3e80a13fabc5f5bf4ba9da0fc3da98dbf15b7ec2354d42",
+      "files": [
+        "ks-sai-gon-vinh-long_1.jpg",
+        "ks-sai-gon-vinh-long_3.jpg"
+      ]
+    },
+    {
+      "sha256": "6cd939a69c0483370f08ba45e8957bbebbbf3e11290e20878a850d8c910ffb3d",
+      "files": [
+        "mekong-garden-resort_1.jpg",
+        "mekong-garden-resort_2.jpg"
+      ]
+    },
+    {
+      "sha256": "c1ed679bc4a9947ea9cf94b4dce8b82b28f09ec26e65bacf88fa034f34a182d5",
+      "files": [
+        "mekong-riverside-homestay_2.jpg",
+        "mekong-riverside-homestay_2.png"
+      ]
+    },
+    {
+      "sha256": "ddfdf0b11efceb07942eb38944bb815dc6fca4351cfdca5350fd7d0ae29f9e84",
+      "files": [
+        "mekong-riverside-homestay_3.jpg",
+        "mekong-riverside-homestay_3.png"
+      ]
+    }
+  ],
+  "most_repeated_raw_photo_urls": [
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/superadminportal.vlg/%e1%ba%a8m%20th%e1%bb%b1c/H%c6%b0%c6%a1ng%20Sen/636524060047864536_logo.jpg",
+      "hotel_count": 28
+    },
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/superadminportal.vlg/L%c6%b0u%20tr%c3%ba/13.%20%c3%9at%20Trinh%20Homestay/636556810392130730_UTTRINHH1.jpg",
+      "hotel_count": 28
+    },
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/adminportal_vlg/dia_diem/nha_dua_cocohome/z1975117178823_54959821b083b0febec20dde920007c0_637315444769365429_61960953.jpg",
+      "hotel_count": 27
+    },
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/superadminportal.vlg/L%c6%b0u%20tr%c3%ba/14.KS%20Hoa%20ng%e1%bb%8dc/636529908068986063_51646736.jpg",
+      "hotel_count": 25
+    },
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/superadminportal.vlg/L%c6%b0u%20tr%c3%ba/11.KS%20Ph%c6%b0%e1%bb%a3ng%20Ho%c3%a0ng/636529881101722784_125749902.jpg",
+      "hotel_count": 22
+    },
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/adminportal_vlg/luu_tru/ngu_long_hai/1_932939842.jpg",
+      "hotel_count": 21
+    },
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/superadminportal.vlg/L%c6%b0u%20tr%c3%ba/33.%20KS%20Ng%e1%bb%8dc%20Tr%c3%a2m/636531143069931832_Logo.jpg",
+      "hotel_count": 14
+    },
+    {
+      "url": "https://dltm-cdn.vnptit3.vn/resources/portal//Images/VLG/superadminportal.vlg/L%c6%b0u%20tr%c3%ba/8.KS%20Kh%c3%a1nh%20Qu%e1%bb%b3nh/636525807594184642_92582362.jpg",
+      "hotel_count": 5
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vinhlong.gov.vn/du-khach-old/khach-san-nha-nghi",
+      "use": "Đối chiếu tên và địa chỉ Cửu Long; số điện thoại có khác với cổng du lịch."
+    },
+    {
+      "url": "https://vinhlongtourist.vn/vi/khachsancuulong",
+      "use": "Đối chiếu tên và địa chỉ Cửu Long; chưa tự động xác minh toàn bộ ảnh/liên hệ."
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "khu_vuc_id": 1,
+      "loai_hinh_id": 1,
+      "ten": "Hotel Cửu Long",
+      "slug": "hotel-cuu-long",
+      "dia_chi": "21 Phạm Thái Bường, P.4, TP. Vĩnh Long",
+      "mo_ta": "Khách sạn 3 sao ngay trung tâm TP. Vĩnh Long, view sông Mekong, phòng tiêu chuẩn đến deluxe. Gần chợ Vĩnh Long, UBND tỉnh và các điểm tham quan.",
+      "gia_tu": 0,
+      "so_sao": 3,
+      "lat": "10.2537000",
+      "lon": "105.9722000",
+      "hinh_chinh": "assets/hotels/hotel-cuu-long_1.jpg",
+      "email": null,
+      "dien_thoai": "0270 3822 xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "TP. Vĩnh Long",
+      "ten_loai_hinh": "Khách sạn",
+      "images": [
+        {
+          "id": 6,
+          "khach_san_id": 1,
+          "duong_dan": "assets/hotels/hotel-cuu-long_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "e9fd8045c66c1457a2e8dcb852d8fd1aa7ebe9cea6d05c89a10a90e992870796"
+        },
+        {
+          "id": 7,
+          "khach_san_id": 1,
+          "duong_dan": "assets/hotels/hotel-cuu-long_2.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 1,
+          "local_exists": true,
+          "sha256": "0ecc953557c2bfe0718ef3474656cf8f270e0c2ba9bc0b798cf36caf5bd516dd"
+        },
+        {
+          "id": 8,
+          "khach_san_id": 1,
+          "duong_dan": "assets/hotels/hotel-cuu-long_3.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 2,
+          "local_exists": true,
+          "sha256": "2c1fe04909105a6241661f242b592182b8eff8273dd937709a168b817fb8b870"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 2,
+          "ten": "Điều hòa",
+          "icon": "❄️"
+        },
+        {
+          "id": 3,
+          "ten": "Bãi đỗ xe",
+          "icon": "🅿️"
+        },
+        {
+          "id": 4,
+          "ten": "Bữa sáng",
+          "icon": "🍳"
+        },
+        {
+          "id": 9,
+          "ten": "Lễ tân 24/7",
+          "icon": "🕐"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 2,
+          "score": 5
+        },
+        {
+          "id": 3,
+          "score": 5
+        },
+        {
+          "id": 9,
+          "score": 2
+        },
+        {
+          "id": 4,
+          "score": 0
+        }
+      ],
+      "audit_note": "Địa chỉ khác hồ sơ Cửu Long trên cổng tỉnh/cổng du lịch; cần đối chiếu danh tính trước khi sửa."
+    },
+    {
+      "id": 2,
+      "khu_vuc_id": 1,
+      "loai_hinh_id": 1,
+      "ten": "Khách sạn Vĩnh Long 2",
+      "slug": "ks-vinh-long-2",
+      "dia_chi": "28 Lê Thái Tổ, P.1, TP. Vĩnh Long",
+      "mo_ta": "Khách sạn 2 sao giá hợp lý, thuận tiện di chuyển, sạch sẽ thoáng mát. Phù hợp khách công tác và du lịch ngắn ngày.",
+      "gia_tu": 0,
+      "so_sao": 2,
+      "lat": "10.2561000",
+      "lon": "105.9701000",
+      "hinh_chinh": null,
+      "email": null,
+      "dien_thoai": "0270 3820 xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "TP. Vĩnh Long",
+      "ten_loai_hinh": "Khách sạn",
+      "images": [],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 2,
+          "ten": "Điều hòa",
+          "icon": "❄️"
+        },
+        {
+          "id": 3,
+          "ten": "Bãi đỗ xe",
+          "icon": "🅿️"
+        },
+        {
+          "id": 9,
+          "ten": "Lễ tân 24/7",
+          "icon": "🕐"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 1,
+          "score": 5
+        },
+        {
+          "id": 3,
+          "score": 5
+        },
+        {
+          "id": 9,
+          "score": 2
+        },
+        {
+          "id": 4,
+          "score": 0
+        }
+      ],
+      "audit_note": "Chưa có ảnh; chưa có nguồn xác định cơ sở cụ thể trong dữ liệu dự án."
+    },
+    {
+      "id": 3,
+      "khu_vuc_id": 1,
+      "loai_hinh_id": 1,
+      "ten": "Grand Hotel Mekong",
+      "slug": "grand-hotel-mekong",
+      "dia_chi": "5 Tháng 5, P.1, TP. Vĩnh Long",
+      "mo_ta": "Khách sạn sang trọng nhất trung tâm Vĩnh Long. Hồ bơi ngoài trời, nhà hàng buffet sáng, spa và phòng họp hiện đại.",
+      "gia_tu": 380208,
+      "so_sao": 4,
+      "lat": "10.2548000",
+      "lon": "105.9735000",
+      "hinh_chinh": "assets/hotels/grand-hotel-mekong_1.jpg",
+      "email": null,
+      "dien_thoai": "0270 3818 xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "TP. Vĩnh Long",
+      "ten_loai_hinh": "Khách sạn",
+      "images": [
+        {
+          "id": 9,
+          "khach_san_id": 3,
+          "duong_dan": "assets/hotels/grand-hotel-mekong_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "014b8722e3cf372efb70228bdeb983545a7825b4f7f41a9079be955fcc93bba9"
+        },
+        {
+          "id": 10,
+          "khach_san_id": 3,
+          "duong_dan": "assets/hotels/grand-hotel-mekong_2.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 1,
+          "local_exists": true,
+          "sha256": "9c3376cae5ae2b3b37d1c9184727d4a7f6e19fb0ea72c7cdd02e582c2fca54a8"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 2,
+          "ten": "Điều hòa",
+          "icon": "❄️"
+        },
+        {
+          "id": 3,
+          "ten": "Bãi đỗ xe",
+          "icon": "🅿️"
+        },
+        {
+          "id": 4,
+          "ten": "Bữa sáng",
+          "icon": "🍳"
+        },
+        {
+          "id": 5,
+          "ten": "Hồ bơi",
+          "icon": "🏊"
+        },
+        {
+          "id": 6,
+          "ten": "Đưa đón sân bay",
+          "icon": "🚌"
+        },
+        {
+          "id": 7,
+          "ten": "Phòng gym",
+          "icon": "💪"
+        },
+        {
+          "id": 8,
+          "ten": "Nhà hàng",
+          "icon": "🍽️"
+        },
+        {
+          "id": 9,
+          "ten": "Lễ tân 24/7",
+          "icon": "🕐"
+        }
+      ],
+      "publication_errors": [],
+      "suggestions": [
+        {
+          "id": 1,
+          "score": 5
+        },
+        {
+          "id": 2,
+          "score": 5
+        },
+        {
+          "id": 9,
+          "score": 2
+        },
+        {
+          "id": 4,
+          "score": 0
+        }
+      ],
+      "audit_note": "Ảnh chính có biển Khách sạn Cửu Long A. Tên/giá còn bị gộp với The Grand Hotel Vĩnh Long trong migration mà chưa có bằng chứng danh tính."
+    },
+    {
+      "id": 4,
+      "khu_vuc_id": 2,
+      "loai_hinh_id": 2,
+      "ten": "Mekong Riverside Homestay",
+      "slug": "mekong-riverside-homestay",
+      "dia_chi": "Ấp Bình Hòa, Long Hồ, Vĩnh Long",
+      "mo_ta": "Homestay yên bình bên sông Cổ Chiên, vườn cây ăn trái bạt ngàn. Trải nghiệm đời sống miệt vườn thực thụ, thuyền kayak, xe đạp miễn phí.",
+      "gia_tu": 0,
+      "so_sao": 0,
+      "lat": "10.2260000",
+      "lon": "105.9580000",
+      "hinh_chinh": "assets/hotels/mekong-riverside-homestay_1.jpg",
+      "email": null,
+      "dien_thoai": "0938 xxx xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Long Hồ",
+      "ten_loai_hinh": "Homestay",
+      "images": [
+        {
+          "id": 11,
+          "khach_san_id": 4,
+          "duong_dan": "assets/hotels/mekong-riverside-homestay_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "6e2a73eec16599b30faab10c57b84eaa40a80f7fffe596f4ee0b5546866a52e2"
+        },
+        {
+          "id": 12,
+          "khach_san_id": 4,
+          "duong_dan": "assets/hotels/mekong-riverside-homestay_2.png",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 1,
+          "local_exists": true,
+          "sha256": "c1ed679bc4a9947ea9cf94b4dce8b82b28f09ec26e65bacf88fa034f34a182d5"
+        },
+        {
+          "id": 13,
+          "khach_san_id": 4,
+          "duong_dan": "assets/hotels/mekong-riverside-homestay_3.png",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 2,
+          "local_exists": true,
+          "sha256": "ddfdf0b11efceb07942eb38944bb815dc6fca4351cfdca5350fd7d0ae29f9e84"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 2,
+          "ten": "Điều hòa",
+          "icon": "❄️"
+        },
+        {
+          "id": 10,
+          "ten": "Vườn cây",
+          "icon": "🌿"
+        },
+        {
+          "id": 11,
+          "ten": "Xe đạp cho thuê",
+          "icon": "🚲"
+        },
+        {
+          "id": 12,
+          "ten": "View sông",
+          "icon": "🌊"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 5,
+          "score": 5
+        },
+        {
+          "id": 6,
+          "score": 3
+        },
+        {
+          "id": 7,
+          "score": 2
+        },
+        {
+          "id": 10,
+          "score": 2
+        }
+      ],
+      "audit_note": "Chưa xác minh danh tính, địa chỉ và từng ảnh; có tệp JPG/PNG trùng nội dung."
+    },
+    {
+      "id": 5,
+      "khu_vuc_id": 2,
+      "loai_hinh_id": 2,
+      "ten": "Cù Lao An Bình Homestay",
+      "slug": "cu-lao-an-binh-homestay",
+      "dia_chi": "Cù lao An Bình, Long Hồ, Vĩnh Long",
+      "mo_ta": "Nhà vườn truyền thống trên cù lao An Bình xanh mát. Buổi sáng ăn bữa sáng nhà quê, chiều chèo thuyền trong các kênh rạch nhỏ.",
+      "gia_tu": 0,
+      "so_sao": 0,
+      "lat": "10.2180000",
+      "lon": "105.9430000",
+      "hinh_chinh": "assets/hotels/cu-lao-an-binh-homestay_1.jpg",
+      "email": null,
+      "dien_thoai": "0913 xxx xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Long Hồ",
+      "ten_loai_hinh": "Homestay",
+      "images": [
+        {
+          "id": 14,
+          "khach_san_id": 5,
+          "duong_dan": "assets/hotels/cu-lao-an-binh-homestay_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "930f8c8e2564a57eaa083a3cd93934da5a6a7fc0f692c7461a443770ddb07780"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 10,
+          "ten": "Vườn cây",
+          "icon": "🌿"
+        },
+        {
+          "id": 11,
+          "ten": "Xe đạp cho thuê",
+          "icon": "🚲"
+        },
+        {
+          "id": 12,
+          "ten": "View sông",
+          "icon": "🌊"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 4,
+          "score": 5
+        },
+        {
+          "id": 6,
+          "score": 3
+        },
+        {
+          "id": 7,
+          "score": 2
+        },
+        {
+          "id": 10,
+          "score": 2
+        }
+      ],
+      "audit_note": "Tên gắn địa danh chưa đủ định danh một cơ sở; cần nguồn cụ thể."
+    },
+    {
+      "id": 6,
+      "khu_vuc_id": 2,
+      "loai_hinh_id": 3,
+      "ten": "Mekong Garden Resort",
+      "slug": "mekong-garden-resort",
+      "dia_chi": "Đường tỉnh 902, Long Hồ, Vĩnh Long",
+      "mo_ta": "Resort sinh thái ven sông, bungalow gỗ đặc trưng, hồ bơi tràn, nhà hàng đặc sản miền Tây. Lý tưởng nghỉ dưỡng cuối tuần cùng gia đình.",
+      "gia_tu": 0,
+      "so_sao": 4,
+      "lat": "10.2300000",
+      "lon": "105.9650000",
+      "hinh_chinh": "assets/hotels/mekong-garden-resort_1.jpg",
+      "email": null,
+      "dien_thoai": "0270 3810 xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Long Hồ",
+      "ten_loai_hinh": "Resort",
+      "images": [
+        {
+          "id": 21,
+          "khach_san_id": 6,
+          "duong_dan": "assets/hotels/mekong-garden-resort_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "6cd939a69c0483370f08ba45e8957bbebbbf3e11290e20878a850d8c910ffb3d"
+        },
+        {
+          "id": 22,
+          "khach_san_id": 6,
+          "duong_dan": "assets/hotels/mekong-garden-resort_2.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 1,
+          "local_exists": true,
+          "sha256": "6cd939a69c0483370f08ba45e8957bbebbbf3e11290e20878a850d8c910ffb3d"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 2,
+          "ten": "Điều hòa",
+          "icon": "❄️"
+        },
+        {
+          "id": 3,
+          "ten": "Bãi đỗ xe",
+          "icon": "🅿️"
+        },
+        {
+          "id": 4,
+          "ten": "Bữa sáng",
+          "icon": "🍳"
+        },
+        {
+          "id": 5,
+          "ten": "Hồ bơi",
+          "icon": "🏊"
+        },
+        {
+          "id": 8,
+          "ten": "Nhà hàng",
+          "icon": "🍽️"
+        },
+        {
+          "id": 10,
+          "ten": "Vườn cây",
+          "icon": "🌿"
+        },
+        {
+          "id": 12,
+          "ten": "View sông",
+          "icon": "🌊"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 4,
+          "score": 3
+        },
+        {
+          "id": 5,
+          "score": 3
+        },
+        {
+          "id": 1,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "score": 0
+        }
+      ],
+      "audit_note": "Hai tệp ảnh trùng byte; địa chỉ/tiện ích chưa có bằng chứng."
+    },
+    {
+      "id": 7,
+      "khu_vuc_id": 3,
+      "loai_hinh_id": 2,
+      "ten": "Gạch Cổ Mang Thít Homestay",
+      "slug": "gach-co-mang-thit-homestay",
+      "dia_chi": "TT. Mang Thít, Mang Thít, Vĩnh Long",
+      "mo_ta": "Homestay độc đáo giữa làng gạch gốm trăm năm tuổi. Kiến trúc kết hợp truyền thống và hiện đại, view lò gạch cổ, tour tham quan miễn phí.",
+      "gia_tu": 0,
+      "so_sao": 0,
+      "lat": "10.1820000",
+      "lon": "105.9180000",
+      "hinh_chinh": "assets/hotels/gach-co-mang-thit-homestay_1.jpg",
+      "email": null,
+      "dien_thoai": "0917 xxx xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Mang Thít",
+      "ten_loai_hinh": "Homestay",
+      "images": [
+        {
+          "id": 15,
+          "khach_san_id": 7,
+          "duong_dan": "assets/hotels/gach-co-mang-thit-homestay_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "60813464c69a954823ac0fca0fd06df97ee666fb5c27a397b9e2cafacc4bf284"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 10,
+          "ten": "Vườn cây",
+          "icon": "🌿"
+        },
+        {
+          "id": 11,
+          "ten": "Xe đạp cho thuê",
+          "icon": "🚲"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 8,
+          "score": 3
+        },
+        {
+          "id": 4,
+          "score": 2
+        },
+        {
+          "id": 5,
+          "score": 2
+        },
+        {
+          "id": 10,
+          "score": 2
+        }
+      ],
+      "audit_note": "Ảnh được xem là phong cảnh lò gạch; chưa đủ chứng minh nơi lưu trú cụ thể."
+    },
+    {
+      "id": 8,
+      "khu_vuc_id": 3,
+      "loai_hinh_id": 4,
+      "ten": "Nhà nghỉ Sông Quê",
+      "slug": "nha-nghi-song-que",
+      "dia_chi": "QL1A, TT. Mang Thít, Vĩnh Long",
+      "mo_ta": "Nhà nghỉ giá rẻ sạch sẽ, tiện nghi cơ bản đầy đủ. Phù hợp khách đi công tác hoặc dừng chân qua đêm trên đường.",
+      "gia_tu": 0,
+      "so_sao": 0,
+      "lat": "10.1850000",
+      "lon": "105.9200000",
+      "hinh_chinh": "assets/hotels/nha-nghi-song-que_1.jpg",
+      "email": null,
+      "dien_thoai": "0270 3890 xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Mang Thít",
+      "ten_loai_hinh": "Nhà nghỉ",
+      "images": [
+        {
+          "id": 16,
+          "khach_san_id": 8,
+          "duong_dan": "assets/hotels/nha-nghi-song-que_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "c76f1d8320454e4bd7320188ec595037e45b63edd7b093fafc859531e3d2f8c8"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 2,
+          "ten": "Điều hòa",
+          "icon": "❄️"
+        },
+        {
+          "id": 3,
+          "ten": "Bãi đỗ xe",
+          "icon": "🅿️"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 7,
+          "score": 3
+        },
+        {
+          "id": 1,
+          "score": 0
+        },
+        {
+          "id": 4,
+          "score": 0
+        },
+        {
+          "id": 6,
+          "score": 0
+        }
+      ],
+      "audit_note": "Chưa xác minh tên cơ sở, địa chỉ và ảnh."
+    },
+    {
+      "id": 9,
+      "khu_vuc_id": 4,
+      "loai_hinh_id": 1,
+      "ten": "Khách sạn Cầu Mỹ Thuận",
+      "slug": "ks-cau-my-thuan",
+      "dia_chi": "12 QL1A, TT. Cái Vồn, Bình Minh, Vĩnh Long",
+      "mo_ta": "Khách sạn tiêu chuẩn gần cầu Mỹ Thuận, dễ dàng di chuyển đến Cần Thơ, Vĩnh Long và các tỉnh miền Tây.",
+      "gia_tu": 0,
+      "so_sao": 2,
+      "lat": "10.0650000",
+      "lon": "105.9160000",
+      "hinh_chinh": "assets/hotels/ks-cau-my-thuan_1.jpg",
+      "email": null,
+      "dien_thoai": "0270 3860 xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Bình Minh",
+      "ten_loai_hinh": "Khách sạn",
+      "images": [
+        {
+          "id": 17,
+          "khach_san_id": 9,
+          "duong_dan": "assets/hotels/ks-cau-my-thuan_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "d5d8df09aaecde1dd1c49429e69cbe21d5bbbc475515198ab7148796c0705325"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 2,
+          "ten": "Điều hòa",
+          "icon": "❄️"
+        },
+        {
+          "id": 3,
+          "ten": "Bãi đỗ xe",
+          "icon": "🅿️"
+        },
+        {
+          "id": 9,
+          "ten": "Lễ tân 24/7",
+          "icon": "🕐"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 10,
+          "score": 3
+        },
+        {
+          "id": 1,
+          "score": 2
+        },
+        {
+          "id": 2,
+          "score": 2
+        },
+        {
+          "id": 3,
+          "score": 2
+        }
+      ],
+      "audit_note": "Chưa xác minh tên cơ sở, địa chỉ và ảnh."
+    },
+    {
+      "id": 10,
+      "khu_vuc_id": 4,
+      "loai_hinh_id": 2,
+      "ten": "Bình Minh Riverside Homestay",
+      "slug": "binh-minh-riverside",
+      "dia_chi": "KP5, TT. Cái Vồn, Bình Minh, Vĩnh Long",
+      "mo_ta": "Homestay ven sông Hậu, view cầu Mỹ Thuận lộng lẫy về đêm. Bữa sáng đặc sản miền Tây, không khí yên bình.",
+      "gia_tu": 0,
+      "so_sao": 0,
+      "lat": "10.0620000",
+      "lon": "105.9140000",
+      "hinh_chinh": "assets/hotels/binh-minh-riverside_1.jpg",
+      "email": null,
+      "dien_thoai": "0916 xxx xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Bình Minh",
+      "ten_loai_hinh": "Homestay",
+      "images": [
+        {
+          "id": 18,
+          "khach_san_id": 10,
+          "duong_dan": "assets/hotels/binh-minh-riverside_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "603e1a0363b693b6b96ee3c646b66da5288f9edeb9a3b597c195f80dba124d82"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 10,
+          "ten": "Vườn cây",
+          "icon": "🌿"
+        },
+        {
+          "id": 12,
+          "ten": "View sông",
+          "icon": "🌊"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 9,
+          "score": 3
+        },
+        {
+          "id": 4,
+          "score": 2
+        },
+        {
+          "id": 5,
+          "score": 2
+        },
+        {
+          "id": 7,
+          "score": 2
+        }
+      ],
+      "audit_note": "Chưa xác minh tên cơ sở, địa chỉ và ảnh."
+    },
+    {
+      "id": 11,
+      "khu_vuc_id": 5,
+      "loai_hinh_id": 2,
+      "ten": "Vườn Nhà Ba Đời Homestay",
+      "slug": "vuon-nha-ba-doi",
+      "dia_chi": "Xã Trung An, Vũng Liêm, Vĩnh Long",
+      "mo_ta": "Homestay 3 thế hệ truyền lại, khuôn viên rộng 5000m2 toàn cây ăn trái. Ẩm thực thuần Việt, thư giãn giữa không gian xanh mát.",
+      "gia_tu": 0,
+      "so_sao": 0,
+      "lat": "10.0980000",
+      "lon": "105.8760000",
+      "hinh_chinh": "assets/hotels/vuon-nha-ba-doi_1.jpg",
+      "email": null,
+      "dien_thoai": "0909 xxx xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Vũng Liêm",
+      "ten_loai_hinh": "Homestay",
+      "images": [
+        {
+          "id": 19,
+          "khach_san_id": 11,
+          "duong_dan": "assets/hotels/vuon-nha-ba-doi_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "08001e815ea3f34edcd73ddc60c2ee8bc851dbb321ce243193426b0064a3a70c"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 10,
+          "ten": "Vườn cây",
+          "icon": "🌿"
+        },
+        {
+          "id": 11,
+          "ten": "Xe đạp cho thuê",
+          "icon": "🚲"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 4,
+          "score": 2
+        },
+        {
+          "id": 5,
+          "score": 2
+        },
+        {
+          "id": 7,
+          "score": 2
+        },
+        {
+          "id": 10,
+          "score": 2
+        }
+      ],
+      "audit_note": "Chưa xác minh tên cơ sở; mô tả diện tích/lịch sử chưa có nguồn."
+    },
+    {
+      "id": 12,
+      "khu_vuc_id": 6,
+      "loai_hinh_id": 2,
+      "ten": "Tam Bình Eco Homestay",
+      "slug": "tam-binh-eco-homestay",
+      "dia_chi": "Xã Mỹ Thạnh Trung, Tam Bình, Vĩnh Long",
+      "mo_ta": "Homestay sinh thái, vườn cây hữu cơ, nuôi ong mật. Tổ chức tour đồng quê, cắm trại, trải nghiệm thu hoạch nông sản địa phương.",
+      "gia_tu": 0,
+      "so_sao": 0,
+      "lat": "10.0750000",
+      "lon": "105.8520000",
+      "hinh_chinh": "assets/hotels/tam-binh-eco-homestay_1.jpg",
+      "email": null,
+      "dien_thoai": "0906 xxx xxx",
+      "website": null,
+      "hien_thi": 1,
+      "created_at": "2026-10-18 02:48:50",
+      "ten_khu_vuc": "Tam Bình",
+      "ten_loai_hinh": "Homestay",
+      "images": [
+        {
+          "id": 20,
+          "khach_san_id": 12,
+          "duong_dan": "assets/hotels/tam-binh-eco-homestay_1.jpg",
+          "alt_text": "Ảnh gợi ý — chưa xác minh",
+          "thu_tu": 0,
+          "local_exists": true,
+          "sha256": "d716de10347a197f0041c631a0940e036cac4de7edc36298ebcb1e70e5ef6e53"
+        }
+      ],
+      "amenities": [
+        {
+          "id": 1,
+          "ten": "WiFi miễn phí",
+          "icon": "📶"
+        },
+        {
+          "id": 10,
+          "ten": "Vườn cây",
+          "icon": "🌿"
+        },
+        {
+          "id": 11,
+          "ten": "Xe đạp cho thuê",
+          "icon": "🚲"
+        }
+      ],
+      "publication_errors": [
+        "giá (phải lớn hơn 0; giá chưa biết chưa thể công khai)"
+      ],
+      "suggestions": [
+        {
+          "id": 4,
+          "score": 2
+        },
+        {
+          "id": 5,
+          "score": 2
+        },
+        {
+          "id": 7,
+          "score": 2
+        },
+        {
+          "id": 10,
+          "score": 2
+        }
+      ],
+      "audit_note": "Chưa xác minh tên cơ sở, địa chỉ và ảnh."
+    }
+  ]
+}

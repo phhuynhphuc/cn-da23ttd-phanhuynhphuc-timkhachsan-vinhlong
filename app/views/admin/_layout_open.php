@@ -3,7 +3,7 @@ $pageTitle = 'Quản trị';
 require APP . '/views/layouts/header.php';
 $currentPage = $_GET['page'] ?? 'admin';
 ?>
-<div class="d-flex" style="min-height:calc(100vh - 56px)">
+<div class="admin-layout d-flex" style="min-height:calc(100vh - 56px)">
 <div class="admin-sidebar d-flex flex-column">
   <div class="sidebar-brand"><i class="bi bi-building me-2"></i>Admin Panel</div>
   <nav class="px-2 py-3 flex-grow-1">

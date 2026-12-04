@@ -1,0 +1,146 @@
+{
+  "checked_at": "2026-11-20 09:04:56",
+  "notes": "Ratings read directly from the matching Google hotel profiles. Photographs published on the accommodation or operator's own website; copyright remains with the publisher. No claim of a Creative Commons license or independent permission is made.",
+  "hotels": [
+    {
+      "slug": "khach-san-sai-gon-vinh-long",
+      "expected_name": "Khách sạn Sài Gòn Vĩnh Long",
+      "rating": 4.2,
+      "review_count": 669,
+      "google_source": "https://www.google.com/travel/hotels/entity/ChoIjoumn-_k2PXeARoNL2cvMTFnYms0d2xqORAB?hl=vi",
+      "photo_page": "https://saigonvinhlonghotel.vn/",
+      "photos": [
+        {
+          "url": "https://saigonvinhlonghotel.vn/wp-content/uploads/2026/07/Deluxe-Double-1067x800.jpg",
+          "file": "saigon-vinh-long-owner-1.jpg",
+          "alt": "Phòng Deluxe Double — Khách sạn Sài Gòn Vĩnh Long"
+        },
+        {
+          "url": "https://saigonvinhlonghotel.vn/wp-content/uploads/2026/07/Grand-DLX-Double1-1067x800.jpg",
+          "file": "saigon-vinh-long-owner-2.jpg",
+          "alt": "Phòng Grand Deluxe — Khách sạn Sài Gòn Vĩnh Long"
+        },
+        {
+          "url": "https://saigonvinhlonghotel.vn/wp-content/uploads/2026/07/Ho-boi.jpg",
+          "file": "saigon-vinh-long-owner-3.jpg",
+          "alt": "Hồ bơi — Khách sạn Sài Gòn Vĩnh Long"
+        }
+      ]
+    },
+    {
+      "slug": "khach-san-minh-khue",
+      "expected_name": "Khách sạn Minh Khuê",
+      "rating": 4.5,
+      "review_count": 396,
+      "google_source": "https://www.google.com/travel/hotels/entity/ChoI_PHB4JmSgrKAARoNL2cvMTFjc3B2OHM0axAB?hl=vi"
+    },
+    {
+      "slug": "khach-san-ngoc-hung-long-chau",
+      "expected_name": "Khách sạn Ngọc Hưng",
+      "rating": 3.6,
+      "review_count": 353,
+      "google_source": "https://www.google.com/travel/hotels/entity/CgsIis2imL64zOCvARAB?hl=vi"
+    },
+    {
+      "slug": "khach-san-phuoc-thanh-iv",
+      "expected_name": "Khách sạn Phước Thành IV",
+      "rating": 4.3,
+      "review_count": 348,
+      "google_source": "https://www.google.com/travel/hotels/entity/CgsIgpDTybLKmZXeARAB?hl=vi"
+    },
+    {
+      "slug": "khach-san-tai-nguyen",
+      "expected_name": "Khách sạn Tài Nguyên",
+      "rating": 4.2,
+      "review_count": 14,
+      "google_source": "https://www.google.com/travel/hotels/entity/ChkI5YOkyY-G48YcGg0vZy8xMXZ4N2pocXB3EAE?hl=vi"
+    },
+    {
+      "slug": "ben-tre-riverside-resort",
+      "expected_name": "Bến Tre Riverside Resort",
+      "rating": 4.3,
+      "review_count": 2062,
+      "google_source": "https://www.google.com/travel/hotels/entity/ChkI4avjhJGyobAKGg0vZy8xMWJ3eW1zenN2EAE?hl=vi",
+      "photo_page": "https://bentreriverside.com/",
+      "photos": [
+        {
+          "url": "https://bentreriverside.com/wp-content/uploads/2022/08/SCT-1-1024x683.jpg.webp",
+          "file": "ben-tre-riverside-owner-1.webp",
+          "alt": "Phòng Superior hướng phố — Bến Tre Riverside Resort"
+        },
+        {
+          "url": "https://bentreriverside.com/wp-content/uploads/2022/08/DLXD-1.jpg.webp",
+          "file": "ben-tre-riverside-owner-2.webp",
+          "alt": "Phòng Deluxe hướng sông — Bến Tre Riverside Resort"
+        },
+        {
+          "url": "https://bentreriverside.com/wp-content/uploads/2022/08/SUTR-1.jpg.webp",
+          "file": "ben-tre-riverside-owner-3.webp",
+          "alt": "Phòng Suite hướng sông — Bến Tre Riverside Resort"
+        }
+      ]
+    },
+    {
+      "slug": "khach-san-huynh-thao",
+      "expected_name": "Khách sạn Huỳnh Thảo",
+      "rating": 4.5,
+      "review_count": 327,
+      "google_source": "https://www.google.com/travel/hotels/entity/ChkIi-rU1Jb7kvFmGg0vZy8xMWd4cm5qeXNoEAE?hl=vi",
+      "photo_page": "https://huynhthaohotel.com/",
+      "photos": [
+        {
+          "url": "https://huynhthaohotel.com/storage/slide%202022/01-bird%20view.jpg",
+          "file": "huynh-thao-owner-1.jpg",
+          "alt": "Toàn cảnh Khách sạn Huỳnh Thảo do khách sạn công bố"
+        },
+        {
+          "url": "https://huynhthaohotel.com/storage/picture%202022/14-twin%20room2.jpg",
+          "file": "huynh-thao-owner-2.jpg",
+          "alt": "Phòng Twin — Khách sạn Huỳnh Thảo"
+        },
+        {
+          "url": "https://huynhthaohotel.com/storage/picture%202022/17-Delux%20room1.jpg",
+          "file": "huynh-thao-owner-3.jpg",
+          "alt": "Phòng Deluxe — Khách sạn Huỳnh Thảo"
+        }
+      ]
+    },
+    {
+      "slug": "khach-san-diamond-stars",
+      "expected_name": "Khách sạn Diamond Stars",
+      "rating": 4.5,
+      "review_count": 988,
+      "google_source": "https://www.google.com/travel/hotels/entity/ChoI-qn6gpCs3NOYARoNL2cvMTFqODVmamxxORAB?hl=vi",
+      "photo_page": "https://diamondstarbentre.com/en/gallery.html",
+      "photos": [
+        {
+          "url": "https://diamondstarbentre.com/vnt_upload/gallery/11_2024/thumbs/(570x380)_crop__viber_image_2024_11_21_11_50_25_028.jpg",
+          "file": "diamond-stars-gallery.jpg",
+          "alt": "Phòng nghỉ do Diamond Stars Bến Tre công bố trong thư viện ảnh"
+        }
+      ]
+    },
+    {
+      "slug": "hotel-cuu-long",
+      "expected_name": "Khách sạn Cửu Long",
+      "photo_page": "https://www.cuulongtourist.com/hotel",
+      "photos": [
+        {
+          "url": "https://www.cuulongtourist.com/cmsstatic/phong-suite.jpg",
+          "file": "cuu-long-owner-1.jpg",
+          "alt": "Phòng Suite — Khách sạn Cửu Long, nguồn Cửu Long Tourist"
+        },
+        {
+          "url": "https://www.cuulongtourist.com/cmsstatic/phong-suite-1.jpg",
+          "file": "cuu-long-owner-2.jpg",
+          "alt": "Phòng Suite 101 — Khách sạn Cửu Long"
+        },
+        {
+          "url": "https://www.cuulongtourist.com/cmsstatic/phong_tam.jpg",
+          "file": "cuu-long-owner-3.jpg",
+          "alt": "Phòng tắm — Khách sạn Cửu Long"
+        }
+      ]
+    }
+  ]
+}

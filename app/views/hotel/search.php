@@ -1,47 +1,93 @@
 <?php
 $pageTitle = 'Tìm kiếm khách sạn';
 require APP . '/views/layouts/header.php';
-function qstr(array $merge = []): string {
-    $p = array_merge([
-        'q'        => $_GET['q'] ?? '',
-        'khu_vuc'  => $_GET['khu_vuc'] ?? '',
-        'loai_hinh'=> $_GET['loai_hinh'] ?? '',
-        'gia_min'  => $_GET['gia_min'] ?? '',
-        'gia_max'  => $_GET['gia_max'] ?? '',
-        'sort'     => $_GET['sort'] ?? 'moi',
-        'trang'    => $_GET['trang'] ?? 1,
-    ], $merge);
+function qstr(array $filter, array $merge = []): string {
+    $p = array_merge($filter, $merge);
+    unset($p['gia_bat_buoc']);
+    unset($p['khu_vuc_ids']);
     unset($p['page']);
     $p['page'] = 'search';
-    return e(BASE_URL) . '/index.php?' . http_build_query($p);
+    return rtrim(BASE_URL, '/') . '/index.php?' . http_build_query($p);
 }
 ?>
 
-<!-- Header kết quả -->
-<div class="bg-primary text-white py-3">
-  <div class="container">
-    <nav aria-label="breadcrumb">
-      <ol class="breadcrumb mb-0 text-white-50 small">
-        <li class="breadcrumb-item"><a href="<?= e(BASE_URL) ?>/index.php" class="text-white-50">Trang chủ</a></li>
-        <li class="breadcrumb-item active text-white">Tìm kiếm</li>
-      </ol>
-    </nav>
-    <h1 class="h4 text-white mb-0 mt-1">
-      <?= $filter['q'] ? 'Kết quả cho: <em>"' . e($filter['q']) . '"</em>' : 'Tất cả cơ sở lưu trú tại Vĩnh Long' ?>
-    </h1>
-    <small class="text-warning fw-semibold">Tìm thấy <?= $tongSo ?> địa điểm</small>
-  </div>
-</div>
+<?php
+$tinhDangChon = null;
+foreach ($tinhs as $tinhItem) {
+    if ((string)$tinhItem['id'] === (string)$filter['tinh']) {
+        $tinhDangChon = $tinhItem;
+        break;
+    }
+}
+?>
 
-<div class="container my-4">
-  <div class="row g-4">
+<!-- Tờ kết quả trên nền trung tính -->
+<main class="search-page">
+  <div class="search-sheet">
+    <nav aria-label="Điều hướng" class="search-breadcrumb"><a href="<?= e(BASE_URL) ?>/index.php">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Tìm kiếm</span></nav>
+    <header class="search-heading">
+      <div><p class="search-kicker">Vĩnh Long · Trà Vinh · Bến Tre</p><h1>
+        <?php if ($filter['q']): ?>
+          Kết quả cho: <em>“<?= e($filter['q']) ?>”</em><?= $tinhDangChon ? ' tại ' . e($tinhDangChon['ten']) : '' ?>
+        <?php elseif ($tinhDangChon): ?>
+          Cơ sở lưu trú tại <?= e($tinhDangChon['ten']) ?>
+        <?php else: ?>
+          Cơ sở lưu trú tại Vĩnh Long, Trà Vinh &amp; Bến Tre
+        <?php endif; ?>
+      </h1></div>
+      <p class="search-total"><strong><?= (int)$tongSo ?></strong><span>kết quả</span></p>
+    </header>
+    <?php
+    $mapsReferenceQuery = $destination
+        ? 'Khách sạn gần ' . $destination['query']
+        : trim('Khách sạn ' . $filter['q'] . ' miền Tây');
+    if (!$destination && $filter['khu_vuc'] !== '') {
+        foreach ($khuVuc as $area) {
+            if ((string)$area['id'] === (string)$filter['khu_vuc']) {
+                $mapsReferenceQuery = trim('Khách sạn ' . $filter['q'] . ' ' . $area['ten']);
+                break;
+            }
+        }
+    }
+    ?>
+    <div class="destination-search-context">
+      <i class="bi bi-star-fill" aria-hidden="true"></i>
+      <div><strong>Đề xuất có điểm Google từ 3,0/5</strong><p>Chỉ gồm cơ sở có điểm và nguồn đánh giá đã đối chiếu. Xem thêm các nơi khác trên Google Maps để tham khảo.</p></div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=<?= e(rawurlencode($mapsReferenceQuery)) ?>" target="_blank" rel="noopener noreferrer">Tham khảo thêm trên Google Maps <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+    </div>
+    <?php if ($destination): ?>
+      <div class="destination-search-context">
+        <i class="bi bi-geo-alt-fill"></i>
+        <div>
+          <strong>Nơi nghỉ gần <?= e($destination['name']) ?></strong>
+          <p>
+            <?php if (isset($filter['near_lat'])): ?>
+              <?= $filter['sort'] === 'distance' ? 'Xếp gần đến xa trong bán kính' : 'Trong bán kính' ?>
+              <?= (int)$filter['radius_km'] ?> km, tính đường thẳng từ <?= e($destination['distance_anchor']) ?>.
+              Khoảng cách di chuyển thực tế có thể dài hơn.
+            <?php else: ?>
+              Chưa có tọa độ điểm đến; danh sách theo khu vực.
+            <?php endif; ?>
+          </p>
+        </div>
+        <?php if (isset($destination['intro'])): ?>
+          <a href="<?= e(app_url('/index.php?page=explore&diem_den=' . $destination['id'])) ?>">Xem điểm đến <i class="bi bi-arrow-up-right"></i></a>
+        <?php elseif (!empty($destination['source'])): ?>
+          <a href="<?= e($destination['source']) ?>" target="_blank" rel="noopener">Thông tin địa điểm <i class="bi bi-arrow-up-right"></i></a>
+        <?php endif; ?>
+        <a href="<?= e(app_url('/index.php?page=search')) ?>">Bỏ điểm đến</a>
+      </div>
+    <?php endif; ?>
+    <div class="row g-4 search-layout">
 
     <!-- Sidebar bộ lọc -->
     <div class="col-lg-3">
-      <div class="filter-sidebar">
-        <div class="filter-title"><i class="bi bi-sliders me-2 text-primary"></i>Bộ lọc tìm kiếm</div>
+      <details class="filter-sidebar" id="filter-panel">
+        <summary class="filter-title"><i class="bi bi-sliders me-2" aria-hidden="true"></i>Bộ lọc tìm kiếm</summary>
         <form method="get" action="<?= e(BASE_URL) ?>/index.php" id="filter-form">
           <input type="hidden" name="page" value="search">
+          <input type="hidden" name="sort" value="<?= e($filter['sort']) ?>">
+          <?php if ($destination): ?><input type="hidden" name="diem_den" value="<?= e($destination['id']) ?>"><?php endif; ?>
 
           <div class="mb-3">
             <label class="form-label fw-semibold small">Từ khóa</label>
@@ -49,11 +95,21 @@ function qstr(array $merge = []): string {
           </div>
 
           <div class="mb-3">
+            <label class="form-label fw-semibold small">Tỉnh</label>
+            <select name="tinh" class="form-select form-select-sm" data-district-province>
+              <option value="">Tất cả tỉnh</option>
+              <?php foreach ($tinhs as $tinh): ?>
+                <option value="<?= (int)$tinh['id'] ?>" <?= (string)$filter['tinh'] === (string)$tinh['id'] ? 'selected' : '' ?>><?= e($tinh['ten']) ?></option>
+              <?php endforeach; ?>
+            </select>
+          </div>
+
+          <div class="mb-3">
             <label class="form-label fw-semibold small">Khu vực</label>
-            <select name="khu_vuc" class="form-select form-select-sm">
+            <select name="khu_vuc" class="form-select form-select-sm" data-district-select>
               <option value="">Tất cả khu vực</option>
               <?php foreach ($khuVuc as $kv): ?>
-                <option value="<?= $kv['id'] ?>" <?= $filter['khu_vuc'] == $kv['id'] ? 'selected' : '' ?>><?= e($kv['ten']) ?></option>
+                <option value="<?= $kv['id'] ?>" data-province-id="<?= (int)($kv['tinh_id'] ?? 0) ?>" <?= $filter['khu_vuc'] == $kv['id'] ? 'selected' : '' ?>><?= e($kv['ten']) ?></option>
               <?php endforeach; ?>
             </select>
           </div>
@@ -68,64 +124,66 @@ function qstr(array $merge = []): string {
             </select>
           </div>
 
-          <div class="mb-3">
-            <label class="form-label fw-semibold small">Khoảng giá / đêm</label>
+          <fieldset class="mb-3">
+            <legend class="form-label fw-semibold small">Khoảng giá / đêm (đồng)</legend>
+            <?php if ($hasVerifiedPrices): ?>
+            <small class="form-text d-block mb-1">Lọc theo giá khởi điểm đã xác minh.</small>
             <div class="d-flex gap-2 align-items-center">
-              <input type="number" name="gia_min" class="form-control form-control-sm" placeholder="Từ" value="<?= e($filter['gia_min']) ?>" min="0">
+              <input type="number" name="gia_min" aria-label="Giá tối thiểu" class="form-control form-control-sm" placeholder="Từ" value="<?= e($filter['gia_min']) ?>" min="0">
               <span class="text-muted">—</span>
-              <input type="number" name="gia_max" class="form-control form-control-sm" placeholder="Đến" value="<?= e($filter['gia_max']) ?>" min="0">
+              <input type="number" name="gia_max" aria-label="Giá tối đa" class="form-control form-control-sm" placeholder="Đến" value="<?= e($filter['gia_max']) ?>" min="0">
             </div>
-          </div>
+            <?php else: ?>
+            <small class="form-text d-block">Danh sách hiện chưa có cơ sở nào có giá đã xác minh.</small>
+            <?php endif; ?>
+            <?php if ($filter['gia_min'] !== '' || $filter['gia_max'] !== ''): ?>
+            <a class="small" href="<?= e(qstr($filter, ['gia_min'=>null, 'gia_max'=>null, 'trang'=>1])) ?>">Bỏ lọc giá</a>
+            <?php endif; ?>
+          </fieldset>
 
           <div class="mb-3">
             <label class="form-label fw-semibold small">Tiện ích</label>
             <?php foreach ($tienIch as $ti): ?>
             <div class="form-check">
               <input class="form-check-input" type="checkbox" name="tien_ich[]" value="<?= $ti['id'] ?>" id="ti<?= $ti['id'] ?>"
-                <?= in_array($ti['id'], $filter['tien_ich'] ?? [], true) ? 'checked' : '' ?>>
+                <?= in_array((int)$ti['id'], $filter['tien_ich'] ?? [], true) ? 'checked' : '' ?>>
               <label class="form-check-label small" for="ti<?= $ti['id'] ?>"><?= e($ti['icon']) ?> <?= e($ti['ten']) ?></label>
             </div>
             <?php endforeach; ?>
           </div>
 
-          <button type="submit" class="btn btn-primary w-100 btn-sm fw-bold">
-            <i class="bi bi-search me-1"></i>Tìm kiếm
+          <button type="submit" class="btn btn-primary w-100 fw-semibold">
+            <i class="bi bi-search me-1" aria-hidden="true"></i>Áp dụng bộ lọc
           </button>
-          <a href="<?= e(BASE_URL) ?>/index.php?page=search" class="btn btn-outline-secondary w-100 btn-sm mt-2">Xóa bộ lọc</a>
+          <a href="<?= e(BASE_URL) ?>/index.php?page=search" class="btn btn-outline-secondary w-100 mt-2">Xóa bộ lọc</a>
         </form>
-      </div>
+      </details>
     </div>
 
     <!-- Kết quả -->
     <div class="col-lg-9">
       <!-- Toolbar sort -->
-      <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
-        <div class="d-flex gap-2 flex-wrap">
-          <?php
-          $sorts = ['moi'=>'Mới nhất','gia_asc'=>'Giá thấp nhất','gia_desc'=>'Giá cao nhất','diem'=>'Đánh giá tốt nhất'];
-          foreach ($sorts as $k => $label): ?>
-          <a href="<?= e(qstr(['sort' => $k, 'trang' => 1])) ?>"
-             class="btn btn-sm <?= $filter['sort'] === $k ? 'btn-primary' : 'btn-outline-secondary' ?> fw-semibold">
-            <?= $label ?>
-          </a>
-          <?php endforeach; ?>
-        </div>
-        <button class="btn btn-sm btn-outline-primary" id="toggle-map-btn">
-          <i class="bi bi-map me-1"></i>Bản đồ
-        </button>
+      <?php if ($tongSo > 1): ?>
+      <div class="d-flex gap-2 flex-wrap mb-3">
+        <?php
+        $sorts = ['moi'=>'Mới nhất','google'=>'Điểm Google cao nhất','diem'=>'Đánh giá trên website'];
+        if (isset($filter['near_lat'])) $sorts = ['distance'=>'Gần nhất'] + $sorts;
+        foreach ($sorts as $k => $label): ?>
+        <a href="<?= e(qstr($filter, ['sort' => $k, 'trang' => 1])) ?>"
+           <?= $filter['sort'] === $k ? 'aria-current="true"' : '' ?>
+           class="btn btn-sm <?= $filter['sort'] === $k ? 'btn-primary' : 'btn-outline-secondary' ?> fw-semibold">
+          <?= $label ?>
+        </a>
+        <?php endforeach; ?>
       </div>
-
-      <!-- Bản đồ tìm kiếm (ẩn mặc định) -->
-      <div id="search-map-wrap" class="map-section mb-4" style="display:none">
-        <div id="search-map"></div>
-      </div>
+      <?php endif; ?>
 
       <!-- Grid kết quả -->
       <?php if (!$khachSan): ?>
-      <div class="text-center py-5">
-        <i class="bi bi-search fs-1 text-muted d-block mb-3"></i>
+      <div class="text-center py-5" role="status">
+        <i class="bi bi-search fs-1 text-muted d-block mb-3" aria-hidden="true"></i>
         <h4 class="text-muted">Không tìm thấy cơ sở lưu trú phù hợp</h4>
-        <p class="text-muted">Thử thay đổi từ khóa hoặc bỏ bớt bộ lọc</p>
+        <p class="text-muted">Thử thay đổi từ khóa hoặc bỏ bớt bộ lọc.</p>
         <a href="<?= e(BASE_URL) ?>/index.php?page=search" class="btn btn-primary mt-2">Xem tất cả</a>
       </div>
       <?php else: ?>
@@ -140,15 +198,15 @@ function qstr(array $merge = []): string {
       <nav class="mt-4" aria-label="Phân trang">
         <ul class="pagination justify-content-center flex-wrap">
           <?php if ($trang > 1): ?>
-            <li class="page-item"><a class="page-link" href="<?= e(qstr(['trang' => $trang - 1])) ?>">‹ Trước</a></li>
+            <li class="page-item"><a class="page-link" href="<?= e(qstr($filter, ['trang' => $trang - 1])) ?>">‹ Trước</a></li>
           <?php endif; ?>
           <?php for ($i = max(1, $trang - 2); $i <= min($tongTrang, $trang + 2); $i++): ?>
             <li class="page-item <?= $i === $trang ? 'active' : '' ?>">
-              <a class="page-link" href="<?= e(qstr(['trang' => $i])) ?>"><?= $i ?></a>
+              <a class="page-link" href="<?= e(qstr($filter, ['trang' => $i])) ?>" <?= $i === $trang ? 'aria-current="page"' : '' ?>><?= $i ?></a>
             </li>
           <?php endfor; ?>
           <?php if ($trang < $tongTrang): ?>
-            <li class="page-item"><a class="page-link" href="<?= e(qstr(['trang' => $trang + 1])) ?>">Sau ›</a></li>
+            <li class="page-item"><a class="page-link" href="<?= e(qstr($filter, ['trang' => $trang + 1])) ?>">Sau ›</a></li>
           <?php endif; ?>
         </ul>
       </nav>
@@ -156,26 +214,13 @@ function qstr(array $merge = []): string {
       <?php endif; ?>
     </div>
   </div>
-</div>
+  </div>
+</main>
 
 <script>
-const mapPoints = <?= json_encode(array_map(fn($p) => [
-  'id'=>(int)$p['id'],'ten'=>$p['ten'],'ten_khu_vuc'=>$p['ten_khu_vuc'],
-  'ten_loai_hinh'=>$p['ten_loai_hinh'],'gia_tu'=>(int)$p['gia_tu'],
-  'lat'=>(float)$p['lat'],'lon'=>(float)$p['lon'],
-], $markers), JSON_HEX_TAG|JSON_HEX_AMP) ?>;
+const filterPanel = document.getElementById('filter-panel');
+if (filterPanel && window.matchMedia('(min-width: 992px)').matches) filterPanel.open = true;
 
-document.getElementById('toggle-map-btn').addEventListener('click', function() {
-  const wrap = document.getElementById('search-map-wrap');
-  if (wrap.style.display === 'none') {
-    wrap.style.display = '';
-    initMap('search-map', mapPoints, 10.2397, 105.9571, 11);
-    this.innerHTML = '<i class="bi bi-grid me-1"></i>Danh sách';
-  } else {
-    wrap.style.display = 'none';
-    this.innerHTML = '<i class="bi bi-map me-1"></i>Bản đồ';
-  }
-});
 </script>
 
 <?php require APP . '/views/layouts/footer.php'; ?>

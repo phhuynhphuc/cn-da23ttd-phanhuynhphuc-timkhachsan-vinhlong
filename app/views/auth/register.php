@@ -13,11 +13,15 @@
       <?= csrf_field() ?>
       <div class="mb-3">
         <label class="form-label fw-semibold">Họ và tên</label>
-        <input type="text" name="ho_ten" class="form-control" required autofocus placeholder="Nguyễn Văn A">
+        <input type="text" name="ho_ten" class="form-control" required autofocus placeholder="Nguyễn Văn A" value="<?= e($hoTen) ?>">
       </div>
       <div class="mb-3">
         <label class="form-label fw-semibold">Email</label>
-        <input type="email" name="email" class="form-control" required placeholder="email@example.com">
+        <input type="email" name="email" class="form-control" required placeholder="email@example.com" value="<?= e($email) ?>">
+      </div>
+      <div class="mb-3">
+        <label for="register-phone" class="form-label fw-semibold">Số điện thoại <small class="text-muted">(tùy chọn)</small></label>
+        <input id="register-phone" type="tel" name="phone" class="form-control" autocomplete="tel" maxlength="40" placeholder="0123456789" value="<?= e($phoneInput) ?>">
       </div>
       <div class="mb-3">
         <label class="form-label fw-semibold">Mật khẩu <small class="text-muted">(tối thiểu 8 ký tự)</small></label>

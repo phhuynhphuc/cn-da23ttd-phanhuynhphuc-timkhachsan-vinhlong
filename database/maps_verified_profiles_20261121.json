@@ -1,0 +1,681 @@
+﻿[
+    {
+        "detail":  {
+                       "name":  "MANOLA HOUSE TRÀ VINH",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: Võ Văn Kiệt/123/1 K4, P1, Trà Vinh, Vĩnh Long 87000, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0901808484",
+                                           "label":  "Số điện thoại: +84 901 808 484 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8XM+FV Trà Vinh, Vĩnh Long, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/grass-cs/AABkmLdB3kUq4uW-jV0PacCvvsFMQlfrivrbd_9latFmwX-musGnn8_Mib5MgrwSxSI8R4w3qA5zxrU5okyzqtaewE1MEzwfcZ_H2Q8TbjY9DshdfLBWeAAgxQ8FdWKx0qX3skn7lVIcYNJa1eY=w408-h271-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QkR-0JCDXuT9zpBJEmqNet3pl3C-tNY1PcfVFy6zGrkKpXveHMGexkA3qFfYzSZ4412rm9HK3kdn7MRjkPzNLHHWrrprmDTPymejxtJj7t0r_BnxBF6EQnq7zUQRhQpaqahbaXMGn0yTk=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tm-k6nWaAqIqDLZxzvTTNTx161fBiSFLJlWPFURu3ClU38w5OfzFZRYZckTWFcHzFPY3O9qj6vqDE-ubbXHcZL7bWDdZGs9DyMcPiGEtjVHxSUzjNEd0a60fywnDwzrWS8CnfqwEylyaTG=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SjZbWLPL611yFqi96yzdMUdaAtiK_xruIosWcwO5RAxlCSYU2XNOmPNtoDalqwNRkHsyuFEd9IaUb8AUQT1zWc8tAdqmX3agaJ5KzEfywnZ1bm3gZnKEgpTHPKfF1QkLQETcp4W-DhfRUW=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sn_wXrq2CzzYIClFlb5zln-Ymkz54wtzGTYQvjrgpIQ3QmT4PfQKkigII3I034rpke5fcENoZMGnQSW7FSEks5JopvNaNKtYcGW9wPuugng5gN_E079YUFaSs4iX13vH5OFBkX97UaxUo=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q300N8edFMGUQ2ugp4x8Ci0f4zgvvhebF_wWPAOuoKD-lMuWSlzxRIFU-57gP0mhRkv7fKaC7aJ_tHoCD0eESXiSoqPB8Ptjjl-4FvuXqswsdrOa1uynE1WKprBM8ijk3tZgbBExF2ceY=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHzAfSs661t9IdBleZLFVdrPc0kNRylzAZHqbd9F3SQatH9e8HirHsJBQF4kihz89r4bIhA9wjfF177N72eXlmE1ZsWRa7_Y4lDcC0O4ZHpV_Bvb0BaZcKmjwfqEcdvJJUCNJ-g5JfR1vU=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOIvrM-NvFt5eO5TECOC6LXzJXv37-0BlmKZCshK5oDD3HpDMQEFR09xOnlND4RTceraRdJ52soc9AWF_jBmiB70AB4ib2yYTeCpV7c64CQepLdeIOjUODb1CVhZOZwAoLbjCZqn1o681G=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RAoLxskwR_bWhOnd0-Vcf-OQJ7CYsKseTkiXV7pX3oqlZ6UeIbGec5C_VdBfNPURz8XfFr84QyIARYUtnU9-JI0Ipm79-r7EDKuG4wdmr7R-GjEssMk5PA8uDlI8jY9TNvjmU-LyemKaiB=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SN4cWV0ppJ_o_4zZS0WX988Yp21AmZImD3xV-AZFt45D0In0yPs04qLnIJEpnhSdP7xJPAw04hoFOq-wc5DhBMTeWaoMH84Ir5NvjR6n3YNycWo0Zjpa62rVPbf-D1NlCBhnpwvQg3vXQO=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/a-/ALV-UjWskIyRTy8bzvzY_ZiF9mdhvF9glRoAQGsTT_DXtTHKaiKvNPP9=w45-h45-p-rp-mo-ba12-br100",
+                                      "https://lh3.googleusercontent.com/a-/ALV-UjVI3S6_jnn6FpZ5sWSkczLsI97ftkhSCb3smwcW2iufcH6xIVE=w45-h45-p-rp-mo-ba12-br100",
+                                      "https://lh3.googleusercontent.com/a/ACg8ocIBn066lKyEt1SjvRqF2sXvjG23lXZD67NmVurqdal1ivsMvBIB=w45-h45-p-rp-mo-ba12-br100"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "MANOLA HOUSE TRÀ VINH\nĐược tài trợ\n\n \nMANOLA HOUSE TRÀ VINH\n5,0(84)\nKhách sạn nghỉ dưỡng · Võ Văn Kiệt/123/1 K4, P1\n \nKhách sạn nghỉ dưỡng cao cấp\nKhu nghỉ dưỡng có hồ bơi mái che thích hợp cho gia đình thư giãn\nTruy cập trang web",
+                        "url":  "https://www.google.com/maps/place/MANOLA+HOUSE+TR%C3%80+VINH/data=!4m7!3m6!1s0x31a017d20f1c612d:0xd12498bd674aa2b5!8m2!3d9.9486696!4d106.334678!16s%2Fg%2F11yfckx_sx!19sChIJLWEcD9IXoDERtaJKZ72YJNE?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Khách sạn Thuý Nguyễn",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: Đ. Đồng Khởi, Trà Vinh, Vĩnh Long 87000, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0398209687",
+                                           "label":  "Số điện thoại: +84 398 209 687 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W86V+2M Trà Vinh, Vĩnh Long, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/grass-cs/AABkmLf3uiIYcK0eYmL7Q_uBFI_ac9e4cUpWeRvVA-zY4d0sjgMZAZWIbA54TpF4YGfkFQO_HIpj65ZKQTpiBUHw_NKiZt3txhlxNaVAvxg0TbUdJv_qTzIGCwBkAtMtbiolyE9CTP-j=w408-h306-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SnGepNP2mLlp5IL_PArSH6xme3zAG0P8SQdPtg-IuIAe1JNF12JEZglHWfU6NCmM63sBW3Z5LEojfiiJLp92CRVsRmjz-jyWdehhw017mI1ddFQyJsUzNpmUMxUTIApcI3PYnd=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TJkg74Tl3P9LlZuVdIsu_WLvIbsJJ_mC2KkJA-QIfRsJaSsRDCEIyQSKFDFZ5W4gDyK7EHEst_hMwvFc1DmAEYFaC0C93e8Sxq_FZuvXKy-p7zuaCFG9DUEn9FMdnZwtXI21KJ=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QozUO2mVvgHWXAfDpoaQ21tX_9vwBeUdZm6clK5ERtN_TqwuPpYUEWI7GEZmohck2cK--uUa9dgF9FEXJEG4b2Gz6uT13ExnYUmo1Sw-BWkm3AQ_oIPKD1zzWwscnPzwtVJScY=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QXZvK4PH1F-Rk_Hj1CndpWZ7ISrpgBOegfLMOhcUifesKEObPKkUCr_5xc3WkYWM75dOh0pu-zr1nsiE0PwcXkg5NgF8jdcXzCMsAUDeY11Oe8p8KNtcZApjGqF7sNMTo7npr-=w224-h478-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q6PgaYvJMStThVMzVhX-IHlYVRJT96W-pd-nuh24iHbo75TEL_ZdUDcu0w_LU8sjEzIBui8B_vHahwSYDbj9gWaFqRbvmUt6tSwM_WuZ4rPbHoE-YhxfoiaWlpqgzg7V5t_8zttA=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDqbejjDy1DWa4AaEmb1dBUgwQ_2N-eJL_bnGwa_H_g4L1tofX-KPQjCRBNO8aU_66uhGP3F9p-H8UoqIDPj28rk46tebOqucKdsP71PZuOHpPbXdF_OorcmHQ44zK0bhN9eTL=w397-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Khách sạn Thuý Nguyễn·Đường liên kết đã truy cập\n \n324 N\nKhách sạn Thuý Nguyễn\n3,9(82)\nKhách sạn",
+                        "url":  "https://www.google.com/maps/place/Kh%C3%A1ch+s%E1%BA%A1n+Thu%C3%BD+Nguy%E1%BB%85n/data=!4m11!3m10!1s0x31a017c385876293:0x6a1937e0814d98a!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9100171!4d106.3441863!16s%2Fg%2F11krwyvd1j!19sChIJk2KHhcMXoDERitkUCH6ToQY?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "LUCKY HOTEL",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 75 Nguyễn Thị Minh Khai, Khóm 5, Nguyệt Hóa, Vĩnh Long 87000, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0777123366",
+                                           "label":  "Số điện thoại: +84 777 123 366 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8MP+64 Nguyệt Hóa, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMkXnbHnHOp_p7_znFUT6xPt6At1ZYFk-TNgtJ2H-RoW0zDuWXXJoVCzlonGebSdOOymij1sD-EiUiWMZmGB0al5zghP_R_skWxbxJBmiBtYkTl1p6krQjnXTyXHZYWKfhYNwpXQ=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RWQvEYxCtO_xQpe8ZK8ca2x5DtJzyN3ftNIAdPUTWFXMRJmJSIBYvcWdvyFFLIVRTFmTiWnOwOsg7lJgSfyurFkHisjC8QJc9ojhecGloTswG33DeRDx5R10K-7T8ItsfwcO0=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R_4q5QYxgsOBqRt7TDP4jHEN70L0Qor59wwnv8XQKV8Ehs7AgLj-psqCE4WF6sDvGTJydWBIwsMp5cIqwexk54VhYnFhYcfTq_3CkAdlpcElhp1wbORWCgbM1v1iHuLVBdY6VxbYtLJow=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0AlTLI6n6db_47jUbcGgKCSwNZsGL7zyrG0LtuV59Es5ix0sQ4SZVEc6Hsvn1Cp95kKjt_ksSU8BRmJssgntKbuLOXXS_-SJI-TEcGyF27Dk90PMOeqsNU1sNoCAF7jjG9a8=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBzspo8QA-1zFxvJ0WRKM0b8Jyg4zjVTsUOzRXi5khZv47zjkHjazryX4nC3ZsnjqzEQQaXrQckMnPJbINdxcgQMGcotyMoioR3cw73_xXJQNz8exxIoX5q_l5LzKcBfxB5Be-wxWajPQR=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9VjyLZ5Ex0req8t0AreeS79nFadvGVXrIOC4s9-olbuZcSc210AEC1OKblJQefDB3gy2OLSZIKo0brbQHKT1LyEMEByhsBdjFAHbBb6izmbjrGqtp7u6-6kxL4Pt_DA01Sjqa=w529-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "LUCKY HOTEL\n \n300 N\nLUCKY HOTEL\n3,4(77)\nKhách sạn",
+                        "url":  "https://www.google.com/maps/place/LUCKY+HOTEL/data=!4m11!3m10!1s0x31a017fc7f85ef1d:0xa6b9a8c1094d8261!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9330583!4d106.3352926!16s%2Fg%2F11y6qqzxsq!19sChIJHe-Ff_wXoDERYYJNCcGouaY?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Bich Ngoan Hotel / Trung Nguyen Coffee",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 22 Mười Chín Tháng Năm, Khóm 2, Trà Vinh, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0939800168",
+                                           "label":  "Số điện thoại: +84 939 800 168 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8QP+QV Trà Vinh, Vĩnh Long, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SbRUfILFRhodnEU4OQm06CfHrdpaAgCPpoCrRfBbztaHKYEsb_f6Cny6tGBB84mxy53JrkIXOibWS6iw25IFxD8hnLjU7dLjhpbyEocmQQOun93RAJhF5fRsTpzwLrxpQB8k8=w453-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qjz3eUCStjsrjOe-ObTtaVuUh8OgdlsfBo081CyRnsfwjIHGIAwbRyIm0ux2wVT4C3A8i5A0XTmALVMU35sNzrgA6Yw7yZV-vqacH0QWRNZV5Ej7mqv66yHBokTpqUHrxCmobgg08THUU=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SvZ_Eaf5WPoxAVDpC2lTzlYZ3sOHEgaYuR7huRV_yI7JBESQevNwuTiGlfeZPv9RNm-Sm_1nnt2uQLxU-zcCzAmDGNPaa4iFyMoZT5Ov1wpm_wEOggzYkOqAXrDYrbm2LEMd92=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QS0KPUmZh0g0NH8hTD-Ldm_1r6gXMTK4RnbkBFgsRLm2dTBRqWR0aspgjvNDY4Y_is8cJTSwV1cWYK6zcNtsEMgc-g2fB2f_wjPvgZwFjkL4SaFf46ih5pIpJlRzWqIZM8Lo76Hw=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXglKffAncuezRrhROSkhBwVEttdsfXpfproaSDIVI7DYBPqgvEuYQBD-J0tUDGXRkH0N-Uw_473sqKAO_sCOPIIJ3CVtrt26WFwjKQOWIAoc5_Cb7q8-GTjOuX82S4BtpuKaS=w298-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIfJfIyIzTU84UA0oMA1REmH7-UkIHYwSJo1PjDBiq5wZpiBh33J9TP1iUXA_GIJGxAORYNGiSWFWvUd2Zq9IjoAxVoDffP78Cvmy6l_gsXd1i8Fg9GvnO6YB_4Nnq4iBlPYBJ=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6ZIeUjKN1E7LgohP0WfTaI9HRbtLJaGNeaMABp0-CMvYLG8PxvFtaDP7xEDKeTNb8LBfAV_XixceozzuPxSBMZH5Uv3wlf7VeijDG0yPWZ0cfYUhnzVIFRvMSYNRnZbPiMvKK=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rf16jRvHixka3LG2R1mZmnsFkEVPMUDJiaz4iOZsbfS4ZLNIgk3xefzQfUhxKq4lEkQUjE3cWIo4gq-V-Y7MH5vTKs8W3myyugDC_iV5Ykc0g-EDdxU7srjOcb2YEzgAJbPbj0=w224-h310-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Bich Ngoan Hotel / Trung Nguyen Coffee\n \n583 N\nBich Ngoan Hotel / Trung Nguyen Coffee\n3,8(164)\nLưu trú nhà dân\n \n\nĐỗ xe miễn phí\n\nBữa sáng miễn phí\n\nWi-Fi miễn phí\n\nBữa sáng",
+                        "url":  "https://www.google.com/maps/place/Bich+Ngoan+Hotel+%2F+Trung+Nguyen+Coffee/data=!4m11!3m10!1s0x31a017b03c2af087:0xf6b89b40680d0b83!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9394005!4d106.3371529!16s%2Fg%2F11rmskhr94!19sChIJh_AqPLAXoDERgwsNaECbuPY?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "công ty lương thực trà vinh ( khách sạn Thanh Trà)",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 1 Phạm Thái Bường, Trà Vinh, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:02943853626",
+                                           "label":  "Số điện thoại: +84 294 3853 626 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8PR+VQ Trà Vinh, Vĩnh Long, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3LFNFjDXbC2TC2SfZ5oWwuHY8G0gXo35xvBEToSI_FpEZcwxh9SSCURooGDD5KbvbAjEkusUVnL4AF6bEix8e-nCOkAkczHAXed6unDQeZUIkQvE0l58_F9tFD00zNqKj1tCaoA=w448-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QaciLBXILXYFcD5axvX6wJf9Vy9lGyaQE0-SVWGaNIBXOCVy1Yy94HgV8-_drLKtaX8GUO95DMD8MIK9nwCV7x_ewPsCdlklNwzpXGTLM-seRoSN3aHeuAT4BYO3eq-ba3HeIuaThUTcpL=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RCjaBDYfPnbL9qkX9E9z9cbP8UzReKdsypVhZHbANCj5Ff8NbnvxPmb8nu4yChfe7bpll2ivDczTZENb1SNMm1IpEVrAbWjfIAff_Am1ZX0Aw7GB4qW6uDaXvWNMpb3WSOtgWPpiYEx9yP=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R03KU6ZjVJY-xlDsCKhFECdwXf9GLPSr8uYDWTr-xuvnXoQEBNvHI2zHb-JlqAAH0f4Nbe8e5wVGojmYZViXPRHXhfi0C8FUa39zVvmVnTnp7sz--LrsjdZpK196JFzblbwphlZvB_9Ytj=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SO0vEdzjjKTMJHuev6E7aMVT-aPeAXDiBqoMBvLfXxjIXI4oY0RjeqoRTQKhE9ONPoCwXT1GBghuhKIgKzCp6_6j4tZrBaxvKedYs6AZIACtj4VMjkqK1HPCofDQZMAYDj0Gvqow=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9r6OHyEbpLHRTG6yWPNW99GSoVfZ8J4CCV2clRvOZzddy8ah6lsxo_xrCF0cebE08uvEN1cfnJSzTU4UDCLSFwr2V5eqHmcTHhcDFViCrphVmQwGUCqH0aT5YJVNtVzXzEzqjemWrEutJ=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QbyZ62j-j6vIPhQYJB433c7L-IsHBFeEoRQ5efJ19bAEGITpK0tVa4fnSJU9JTkjRUtettlmgwRwWtNArRgqQRuTIfjzkkbiAgzAe2-CbJQecRHMap3vZQ_sygd0JgvAWXawh8mg=w224-h298-k-no-pi-0-ya142-ro0-fo100"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "công ty lương thực trà vinh ( khách sạn Thanh Trà)\n \n603 N\ncông ty lương thực trà vinh ( khách sạn Thanh Trà)\n3,8(691)\nKhách sạn\n \n\nĐỗ xe miễn phí\n\nBữa sáng miễn phí\n\nWi-Fi miễn phí\n\nBữa sáng",
+                        "url":  "https://www.google.com/maps/place/c%C3%B4ng+ty+l%C6%B0%C6%A1ng+th%E1%BB%B1c+tr%C3%A0+vinh+%28+kh%C3%A1ch+s%E1%BA%A1n+Thanh+Tr%C3%A0%29/data=!4m11!3m10!1s0x31a01754693bbf9d:0x97bf8a0b293f6b7!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9371458!4d106.341914!16s%2Fg%2F1tgnjkt_!19sChIJnb87aVQXoDERt_aTsqD4ewk?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "THE ROSE HOTEL",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 240 Phạm Ngũ Lão, Khu Phố 4, Trà Vinh, Vĩnh Long 87100, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0903345615",
+                                           "label":  "Số điện thoại: +84 903 345 615 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8WR+F2 Trà Vinh, Vĩnh Long, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q5CoqIJWgWQm83dFfUz-fC8c4h4fGJS9etZnD1io02tGTaVrjRlxZySnp2iwyYOsMDllbQy6q_K3LrCH3qfucgVUirCRRRQEf_J_qMV1oqgnrY2HPV2yw7OhA6cffKE8S7oyNp7A=w224-h335-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRPUj69rxDKbgzc7dpZVoT6s5W90w4DbLPqNf0TohQq-xx1YWPUIp_USyT1Ij0byewz4vGtdwLN5mPatk5LkALhNGOtGoT0v9WwVGMVIOLgBKN4KyBEpDNkOFm7Akdkw1B8lHupX6QMOY=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Re3rq-v0Z6mmOe9vBhlbdA5AUHKrxe2pazky7O06YNT4j3AWRbPEOQc-mW7ENpYMzsBveg9jQttmGSae_Iaj-wn1LNMlS-N1E7mHbD18XprETqiEPT4oeAjr0BXfIUpuhJqDoDx-DWj8tU=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TsrV3yRHM5kGS8szcIh-f3i3xWY9iDNNjOx7wQPqa_nSh9_XNgDZCILNjt8yWMgowoNRjytPRm3oh0geZPLE-sADdAXkvS7lkFXf-5Bhk0qVzNdgPQpWPVl0P1mVPGlDULDuGn=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6T3CbqcL3ePTXo_8l0OsQqHyfllQFV-6DOXMgSAeEr8IOOjMH5dyngFjy20RSDR9LC5GGWkqQx87o18V3a500EKE0hF0NaN5V8A9vNlCIFRo2uBBANHBH8fMibUnU8uFtco4=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TJC8OhExkyfvRlx2AKHimpoJ80tjc4Jtu9zLP5wcmW0vdVHco1llN3l2_4C2Wm3t1c5dbHIWxEhKW-z-tZi2Dzj3nBop7uP1lTPzyQ_p7nBHxO2H-4GrplJP7JcONo9-th4Lde=w298-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGd3vOSCFqqvPU4RNGq9TIeXjEiJDFfsGGkswplKAaJxKCi4g_oYXeE1d6LYPN81a9Oe8lL5-DnMQhCiF3P_fqWgkUfT6si_uwWg-0kjYUVtFVugzA7AfKMPlEEnpvlw-q23kg=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Suuj67s_gXPoxaDZ-6GMqLolbgfs-8IBBlcUbKB6E0SUHBYGQC3T0VbDGRRHDh5Z_HTA0gV93dDbGC_vzG6jkW-SfAJhdvVr2fudAgOdCLpI_Q0sRHGIdV8ZKk1DkkvCQ-3xEq=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6i6sWpThpZ6oGyYP_Lv9cRZUCcg4uuJaaJpSynBryu-1-JsIxOcrY3bfK-fpee6Vzj8wZDvODzPR7XqxTZHv57wDSzzSF9bI5QlNTkAqrmk0QRVL4mZIkl3d-jK85OeVn-SO_=w224-h298-k-no-pi-0-ya240-ro0-fo100"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "THE ROSE HOTEL\n \n743 N\nTHE ROSE HOTEL\n4,2(140)\nKhách sạn",
+                        "url":  "https://www.google.com/maps/place/THE+ROSE+HOTEL/data=!4m11!3m10!1s0x31a011695ba78d3f:0xa6768aa5ce043722!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9462037!4d106.3400339!16s%2Fg%2F11vl91k4nw!19sChIJP42nW2kRoDERIjcEzqWKdqY?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Samphia Homestay",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: Võ Văn Kiệt, Nguyệt Hóa, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0937580388",
+                                           "label":  "Số điện thoại: +84 937 580 388 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8QJ+XP Nguyệt Hóa, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sv8mfEBUHqovKms-xjcyLMS173T2AGZCfK-QbJ1xknIJie8ouBWEcMfqhveC9OPwHYJNvtOOXQfXd74Z6XhfcCi_P7CDj8NzsrphW9DeESePXBy2mxsqOP0QMMxNltjcp5xRsX9ZOgc0E_=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDLsFmw-xBT8DTPBYNKQVykA0lsQ9AV_UvUZeFSGxAR8Ml0twnkOb9sn0O7KFD29yHNq0r-h8mgGGTLEG8xC8jbmKiroO1AF-InR4vQW1B1bCbp-t7PBNWdiW--AbYZvyx2I6AqlQkgSQt=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzA-d887RAvMs4pIhs2Tzb-PNuLdJVgWosW3f9ADeGxbUtOkRbMrUGIr-s1xPYxQnGsZEU3vwYSXwmPAjK1EWB6fmdgFvDqjvyA--upYXkzktY2gDwMwn1x6bGSI_IGbhILBV1_zoOaFnN=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SPHNOfAzaoBP4vrrw-BGyuxdzWpdOxMOumZCKulvExkn1SZPyFvzXxmVv2Y9aSE0EVEo5c8Ha10x2kh3Vh2tTR8IrggbLReIzX74R9rPGv-Q8ZDQn698rBEw4ua4hI0j4Q-8dPv_V6Cqc_=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R54MKwo3lxrcd7yINP2W__LlL0SuORh6gpvFPEcHHD5Kd2XImSro9JUVZVEfRDzkEmeabHtcmo_y364CsC20IRhGmfv3DWZs1JDlbfVXPwJ5x9IdUPjtyKuxMmk-yt3tVUqV5Pb37it84R=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SkzVwXaD6r3dzFaSmdFd-DihEDKy6bSdd1JDGEV7IYpqAIOCWS0GsBfImy9FA62K0MXogeS-b6-3hOq3TA0o2qskAoXAipUmTUq8nuac0rBfLndI9dtICn6V0sdenBHiXmSgR9H5GXaTE=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q36lBWWDBihKJLzSXoK7uLBtZndSeSPZ7HhfCKyDNvDp_DfFzZozNvnmxHxZjYCkZO3_zl6bPi6kKHY4pls3x5AXO-Ea72rVB7KkijnYg1pzkHbsbPlwfa2t1PvKo2q6Zp6BeBnXDv-y4=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QqAXubLTxpnU-_YVWCx9UqO6dpz-4estvN1SluReTmBbQFCDB3YSE590KECq4nHRAjpO4XIVcBtgI6p1-TOJtq9GfdCI3jMsDMXB1dg3uXzzI3fsTLJEwuXudy6Bi92MI09CsvmIKBA-d-=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDETfmHd-REYmGK_oOXFwBzXRkS4UEYd8T3WMCCQ3wzaMtapprHsqn2yVYQgBNqQKzgA_VmkPl7iuU8SjXLpQH2TUy41VoXuQD6qDk5zSlyEGk2NMQCKVlhrpAKAOsZxnCmK3Z8ZeoqqTF=w224-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Samphia Homestay\n \n928 N\nSamphia Homestay\n5,0(51)\nKhách sạn\n \n\nBể bơi\n\nĐỗ xe miễn phí\n\nBữa sáng miễn phí\n\nWi-Fi miễn phí",
+                        "url":  "https://www.google.com/maps/place/Samphia+Homestay/data=!4m11!3m10!1s0x31a0174d27d8e36f:0xa8b67f262358df1d!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9399523!4d106.331771!16s%2Fg%2F11j30pqlp4!19sChIJb-PYJ00XoDERHd9YIyZ_tqg?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Khách sạn Cửu Long",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 210 Nguyễn Thị Minh Khai, Nguyệt Hóa, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:02943862615",
+                                           "label":  "Số điện thoại: +84 294 3862 615 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8JM+HH Nguyệt Hóa, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVpmLtbv7NxpmQFU-bjzIpukySy0grlkAX3j_14JidYCbvTsobpU0s6rTPdAbXBbFfE6lhCjQ5dhXM3cHEtbEclFRqTdMfzZrpalBYwebgxKLyo9Px2a5bPWgSK0e2-RwCdXcrCBw1vq1h=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TF49x_sfr9LykAObTiWB2e_BayDETmITBzxIItLTsSQOFlyPvHWPasWiE5Gn-F24dz9zw3xQOagY0t21D6AI9WkOzU_Bqg8IxFRrOdlFC_tvIxZXOe_inCQiFJ75vsmboQZ1qQmHWOaCo8=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SvVRsoyOO8PVCg6sOGlTAp7HPnvzQcAv84mQWHq0jEOpgtHT8GGaWaD4kGxJv6DPbKcwUa0GsFnH8v113rspw_bnqKYgfTlcO04yb97jcV1USM8Y2AKRhJwJ2iGmTMgd0yO3--Yw=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QYK_UTSGeu7lONFUpMyw84gBzItlflHX6WoF2_GZzh8L-M3jwXxAfnKEqz_KPcDVEOIO9usGjaWhziQeGkfDlYVaEl9xGuQ0ueSvQjXFZyG_TbsQ4HqswZG0vZ9N8OeuXghFMF8ma-soc=w528-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QHYf-X2Z8qQuuNIN99xQDjrrMd3MVfrRPmKLL5Zis44_g3ggM-DEAV17eyp9X_gO0NRd9ngiKJ3D613kzVrPgK1Xsbg95FjaR8INnBwGQ5rzBV9ey7mNCCdbbD7DDk2GDW5vgQ=w224-h479-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TLG--YZz73_QT2AwhhCEYC1IGe5e0TRhM9HTonwl6KAvpDqnGV7tzDtqWdQEj1kuP5MFwq9CKeRzG5jk4A6FMXOG8X2EgE6m7vqqMTW08A2Ql50Y16femRvVMRo-Sfp-b5OmQ=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rbp2R0G4rvrZ2ubqH-0DYy5wGeB_SGx0Re1Ur0SqwNALQrkzIDufB9EDeW5mHSC2iCa5ulbCxf_GusHiRn8cXb76f8IhMCxDTGP6P_DAoQxwPFt6JjV8Nezj-1pRo42saKqam03gzFO7d5=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REdDd68_ShdQefKfEPz0nxElWdhbPCjq0H5jB3kX7IkfjYvZPPvWS2maMA7WQ2ubv0phShUb3SgpfJcG4LkqFTqcD6P_SHEJXFeubBrzwLbmh2AQw3vbq0ARPxX47uhMnjXDQKaA=w224-h398-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Khách sạn Cửu Long·Đường liên kết đã truy cập\n \n593 N\nKhách sạn Cửu Long\n3,7(912)\nKhách sạn 3 sao\n \n\nBữa sáng miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nBữa sáng",
+                        "url":  "https://www.google.com/maps/place/Kh%C3%A1ch+s%E1%BA%A1n+C%E1%BB%ADu+Long/data=!4m11!3m10!1s0x31a0174fc5c13201:0x98b5c8896371a4f9!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9314504!4d106.3339229!16s%2Fg%2F1tcw_03b!19sChIJATLBxU8XoDER-aRxY4nItZg?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Nhà Khách Trà Vinh",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 25 Võ Nguyên Giáp, khóm 6, Nguyệt Hóa, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:02942460001",
+                                           "label":  "Số điện thoại: +84 294 2460 001 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8CG+CC Nguyệt Hóa, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXjrifSb16p-HcT7Gzf-RNHwDY3YzkNlVmfHD6FpLY_huiyn_DFdPTQ6sXYVNcern4ttKrghEmuCzFProKmTf8Mmu47oK8p-6ko1mPRFKc04AgeS_CQNQa9DEwmjNVTa_BxSMGkq4QLUV3=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RAL5Dg3aNNaxFHGI_eHuP11quhwMd-NT-PylX6G_Q_raTy2mnkI_8XOcDQKyGZY7DnwXiO4JiJ5a7db_kmYNg8s22vzPLuocby8VmKstlEmIKdMJFWxegQyvJrTzPmCoopC0v5zFgtcuc=w395-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RyFYjtIwQrqP6yrOk_-arIdIbK97vp5o6C0dTjSVXOv-uoH6hvsl-hLUnyLxMgjKDg0HuAqjguuBMcVi-FPAxwVyV6LnY5e5BO6FMbWghoiIvXEchSi-7kHnoaydvcBTXIl1ABTM3E3wY=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StrTzLOfUb2qQUgBMAUc8X2ihexoGnqNKoXcH1EjWm7mX9SRJMcDH9ptM6d4mg413BRgPtjL_vwyua6CfFLKrUapSdKZGZCAKfGnK2N2qBwNggiPpObR1YdwXPZhPASJOfFNI=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKCJSsX3T3dnml5k4A2ENoUacKuQjWDMuoS0OaswWruHDrLhVpT1MD6VHtltd8rB9TEGT5YF27Txl3kxnmOS84HYEhNjG7_WiqVmMuAqZ8fXKh6kBdRFxXpDmpELkvvCauA_Q=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RyavkC80GyijvsV2wZHFG3WrHqP9lRSZCiiy_WpmHin_1LfupB6pl0qlGyMHaSAnRGSUQnSLt9JMgBpT7TXnhFeFaTzInAhygJojuOFZbcFrwBZTZLjf3k2BHodmQzwVIJExJHzcR3NOSx=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZDTnMtXMyk2EJjrE9Js0aYLdjAyu40gJtBhx1sm-Z9e11cNlJY_qJs0tgXl3fNO09URGpshGU6xfHZOu6QzuKg2qtozf4CVilFH3FvoaHvtKGW2vm8AbrB2g2BOW6Zb9Fnjqm=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGQfIsesvHRU8j8OurL-uQXdiy-BDs3NMAz3GfRImD2_Cw82RCU588qA6RRKl9ytgqLEqH6sbgNmi3W9GQD31v50JkPJYcdhJekkeIvHhWDoHJ9oxpymOnv-H60Cz6DC56gk16=w447-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXjrifSb16p-HcT7Gzf-RNHwDY3YzkNlVmfHD6FpLY_huiyn_DFdPTQ6sXYVNcern4ttKrghEmuCzFProKmTf8Mmu47oK8p-6ko1mPRFKc04AgeS_CQNQa9DEwmjNVTa_BxSMGkq4QLUV3=w529-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Nhà Khách Trà Vinh\n \n1,41 Tr\nNhà Khách Trà Vinh\n4,2(487)\nKhách sạn",
+                        "url":  "https://www.google.com/maps/place/Nh%C3%A0+Kh%C3%A1ch+Tr%C3%A0+Vinh/data=!4m11!3m10!1s0x31a017402ee64579:0x9df1deda33533981!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9210013!4d106.3261095!16s%2Fg%2F11gds37sz0!19sChIJeUXmLkAXoDERgTlTM9re8Z0?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Khách sạn Mỹ cảng . Hotel",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 251 Đường 30 Tháng 4, Long Đức, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:02946283283",
+                                           "label":  "Số điện thoại: +84 294 6283 283 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: X8FP+G5 Long Đức, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ThvDTahsCNX_fyGzSwnTyTezfwzwpPhKcP2OhnbowOvYAQu8F2SEtPYusRnteAKU8o6Jxs7OVx6FbwWfwmlnKPRLhXpR5rT2Yb4vqxrhmWpjhWIGBEDJDacU7Y4HK9VBD9YijI=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QeEXcHoQUdpYa1MOu48bmSeLNySqa_-kpH7lADz09fbX3ddJA1ziE5XJTmZyW77pXGAQ2C6DUOVgBgUNR7LAlEC41e7hWAruS_-g-ImU2Mz4fFwaAyQpi9F9CyOIVkg1-m98Llc-QCeKRN=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QjHWugXvagyrdf6Sys74tTPEFAr4WajdZxHzuP3h6CFhNoDGhdjZCUa7NgkMnVC3pMz3P7ao2tAuOTzHegFLD60ikHliEsEcU9zJaCL8riVW7ckMHUqgomf04mMgpE_zOB-bjd=w224-h397-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-cn4-pf9kQo1BlMd8wMugjyH-9ao4VLmlqy6zWV88jjgcNK4aPDo54slAjW1cyChQecjX6kdnBIr5k5dm-SrMPaRJ5jy0g0njBbXPz2zh02tqtiyHFlI0vc-1utHESx62l2yU=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THA1vBAimkTRtpGNRBq4ELuCNtmJAcczhHpvZf3u0HaGE4Z0cqA-PJtKsoFEHl-p98RMnPeunEiNmVelOzFkXhy_uLtzfsXfw8cETCBh4mw-Us2d8cuLXV7lqrsxiVoQAajUTffg=w224-h397-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TZlMvM9jQd-8KfxJPPDCjDlznscSUaYQIWTReieZ62bohMVWEkpWNBc-hkOrHaFmC_urnNfWJWJjn4_e9bhf1D6bskaNWOc2-R8ztERrZHjuLIVVQoO4Zycuu5XVigYIbZqkCN=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RrLAVRwWcvrQeofXOIvNvvIOhRJyDepjey1Geok92HfNdVDTxAfAlcAfh5pcC2LfwKmFp_AGR4764gEwkAPOb1Q2lkvuHCbO5nj0PSWr7RMQb8s7-mY7F3RioETSveRkSS6pLK6A=w224-h398-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Khách sạn Mỹ cảng . Hotel\n \n626 N\nKhách sạn Mỹ cảng . Hotel\n4,3(119)\nKhách sạn",
+                        "url":  "https://www.google.com/maps/place/Kh%C3%A1ch+s%E1%BA%A1n+M%E1%BB%B9+c%E1%BA%A3ng+.+Hotel/data=!4m11!3m10!1s0x31a01118f33ca007:0xe22ee4b0843f05a6!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9737767!4d106.3354405!16s%2Fg%2F11t4k5x0rf!19sChIJB6A88xgRoDERpgU_hLDkLuI?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Khách Sạn Hoàn Mỹ",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: W8JM+FH2, 105 Nguyễn Thị Minh Khai, Nguyệt Hóa, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:02943862211",
+                                           "label":  "Số điện thoại: +84 294 3862 211 "
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qe8hQzBqHbqLEWfrys0LHqv4_2VZH_DRPPWpsJegak76y6-HhXkMK6R0hUTsadHEitdQlBYGjQF0Ojg9jf_HEDbhFcEO5RhKXSZJit2iVvQkoNaw2SgcpQIau9HEkX2rhS5eX7=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5VY7_QvcaVui4piZ--qw_G1bMk-YZJemnYX7lFbj7bQmPk0do_lrzQjuCsyUPC0NkAssX2oz6fmLOOwS8qa2RqdE7C8DV6vzXdSrvWlPQEKJBg2IJSfmiNoFbfg6H9aEtWK4E=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tbu9IaSplaToBMKLXHuhvugP_i8GYOv6khifVvZfTerkTVQgdH6IU8WgYZWxgeICd666xEljc2p7ZoLXbq9o8c910fZIzstpMaDVrsh0myaLHhwaA42xWOuRaoDCjPSGyWRxLJPg=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QnMw7C7cuev_x4KIOm83LIQz6UNcdRP1_Ngfd58hLdhmRMPPHneF9yEO0CV47lfnIxUZTd-nQY4NhkgJHcmKyzGN245Qdn3b5BXgioAemg7umunlbRPcYVhL5akEYtykXZ6iYv=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sr90dely6_2jeb3ucsfw4iTL9aMpSTgcsUfeAkr17mTimfPxMEzRSZ60LArxlZubPKodD-UnoV6u1C7xIHBYbdL51kiZZobI9dHw4d-7mR33AkLrjPp-Ssee5ajKXzBnYQDZMrew=w529-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Khách Sạn Hoàn Mỹ·Đường liên kết đã truy cập\n \nKhách Sạn Hoàn Mỹ\n3,5(144)\nKhách sạn\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nWi-Fi",
+                        "url":  "https://www.google.com/maps/place/Kh%C3%A1ch+S%E1%BA%A1n+Ho%C3%A0n+M%E1%BB%B9/data=!4m11!3m10!1s0x31a017406c508ea3:0xe42a5d41ed3663ee!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9311667!4d106.3339569!16s%2Fg%2F1tdxbshx!19sChIJo45QbEAXoDER7mM27UFdKuQ?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "buttons":  [
+
+                                   ],
+                       "images":  [
+
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "KHÁCH SẠN GIA HÒA ( CŨ)\n \nKHÁCH SẠN GIA HÒA ( CŨ)\n3,8(77)\nKhách sạn 2 sao\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nWi-Fi",
+                        "url":  "https://www.google.com/maps/place/KH%C3%81CH+S%E1%BA%A0N+GIA+H%C3%92A+%28+C%C5%A8%29/data=!4m11!3m10!1s0x31a01751daa812c5:0x3c29cf6ba7804570!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.932993!4d106.335337!16s%2Fg%2F1ygbbbjzy!19sChIJxRKo2lEXoDERcEWAp2vPKTw?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Khách sạn Gia Hòa 2",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 252 Lê Lợi, Trà Vinh, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:02943858008",
+                                           "label":  "Số điện thoại: +84 294 3858 008 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8PR+GF Trà Vinh, Vĩnh Long, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVOUwiQlk1WbL6DZZeWE6_-wkuMzxMhbM18xKbMLH6WzX4nZ-ErvIy4SV5kBYM9L5n1REB58ytQEDtlFbjBgUc_ra-lWyYUODDESUmGzS4HjxwozOvBl6zDzn-RgYJ8SuA-PxBkg=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5GVVV2HWhaawa0TxpbNrqsd7_TycDRtfbLTK4tJGI4sxZx84e7LEF2bFOkPhTIcPxuCFhmMMQeXQUIXi6dvkpEaWHUc1hB3AHuhMn3CVo1I5GZTDHfyvpWjNzOlIh6Wn37rouMA=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TirxY-ea03TzCtEEVVzikmiv11uMiY-gH1I0Y4w752bvNAap23KAxw8nGAJVt5SgfNfog9tiMrmKnVkK0sp9rqCIV6OX9lcvzG5-ynCKH7j33uccVaOAViY_T2NniCS8_Lj17VmbJ6prq0=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RCGWaFb9vrWIdMzd93OIT8EMvPL8vxdOwSvoEBuzeQV9uuYULTj34wn6mtpcVdmPcGf7lT4u3XJqvgVouxE11oFFsNqgKvhecUZFa5ocwWLO7-m-c-eQULOWQ347sI0R8G0fGd=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SULIReerPFsuq5z6hOdTXJRoqrGmMkGqZSt8-Gca0JybHYnH6-bGJr6jqTG6RwLZxjbIDsyqysBKLVPBGCaoHP1VGScp104SV187fOq5k_EXsFWdmQaxrtzeLBvsBhQJKhUbo_vsKMJy0=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMUJqFXKMG6Y8urCcmPTX69hJx3465sLxl8aXtN3taRrBQYRa44dL_ho7hVcCQcLy1HBKS9-0wSiXLf7I5C4InPhj1LOIyUsGOzM7adSp1ocyKHhAmLcZMYLJUfmFxiwzm3X4OHMdc0Yvf=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDEytIltSz33HvzQzfx8iMp6kH_Lj8dWZ5r4IuQiOu8OF0ijlECyFHIVT9PLSgeH2oqgGeSTReAI2TzvOPg6T5DKsb4HYKdgNC7WI7R1m4_Aw_8OWXRKTSD7RYP9f7BI7_eMG_=w224-h298-k-no-pi-20-ya256-ro-0-fo100"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Khách sạn Gia Hòa 2\n \nKhách sạn Gia Hòa 2\n3,3(173)\nKhách sạn\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nWi-Fi",
+                        "url":  "https://www.google.com/maps/place/Kh%C3%A1ch+s%E1%BA%A1n+Gia+H%C3%B2a+2/data=!4m11!3m10!1s0x31a017546d1148af:0xa6f65e5f5a10ff05!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.936257!4d106.3411962!16s%2Fg%2F1hc79twhw!19sChIJr0gRbVQXoDERBf8QWl9e9qY?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "buttons":  [
+
+                                   ],
+                       "images":  [
+
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Tấn Hằng\n \nTấn Hằng\n3,5(99)\nKhách sạn 3 sao",
+                        "url":  "https://www.google.com/maps/place/T%E1%BA%A5n+H%E1%BA%B1ng/data=!4m11!3m10!1s0x31a017541aaba0e7:0x41684574f572554d!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9353164!4d106.3413158!16s%2Fg%2F1tftbtv2!19sChIJ56CrGlQXoDERTVVy9XRFaEE?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Hotel An Khang",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 69 Võ Văn Kiệt, Nguyệt Hóa, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0972676499",
+                                           "label":  "Số điện thoại: +84 972 676 499 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8QH+4G Nguyệt Hóa, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/grass-cs/AABkmLfDvSUtNZrH4lzr0-Yk9mEhXTPuaiX1kvzhloUoIAfzNphUnM_M2W31ie2jMc3ygNHWSZdcaEbNfy078kc_dhnRTCfMZlORjrPY3Gosl0eignG851p9FzjF7a8ohhBbNZF7U-FE=w427-h240-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T4Fxm0YitXT9Q_uGItSoiCvMJkGL_kYpLlNwyTStNd1W6irQNpbtqS2RvmHOKnKa_Cjexvjmnj4RvyS3ZRb2V0DhZkYmIzjYB7TBzl5VyGVrK6KKd3cQI8D5lyRF6RM9SzoUp9=w530-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QgsxyXsDQn8GM3W9LuaOMzVKTZlATDqbEN3Fc9dbYwU3kbZSm_XyD7ipvqvvDzOdYFljUkiUsmnUhHRwpbcjnFc2MRxYtHSbOEah7z1M4yVshdH2eoRcTmgTCzsINyRAzCv88h=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjXZgR0VJ2TGxaERjeadbafMhLiUswiAoy_z9sigjqbg1aAluapYBrMdg5_SF3qxHHVgs7FSkYIYzKpVxVBit4koF6dLfm8QEJYieQMDCsKgavNOKH20Kp9vaRZzTcO84Wrjw1=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SygxaSzQwDB1cc7EK6D-VkzGKoDU6WmqDXHpuAd3e5h9YD5VDwMXqjTxujQOtwN7iolNhwG343HAMo4uvmijxBB96NMMZWGcF8tpdQQyt55hv8nvS1iUat1OoE9MEyhC1jKZww=w224-h407-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFxmgMbMcP3kIIrlMQbqUzQXSWP6MOdBsL0VG0tRPL1eYE_6Oc2fJlzRFxIgjwnQ_W0wkHyiAvt5WxPoqkzCRfjlYSOnf9Yj-Z0wlXjmPyk9J6pgRjTpQX_IzU1pVfHL4nOY64hQ=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T4Fxm0YitXT9Q_uGItSoiCvMJkGL_kYpLlNwyTStNd1W6irQNpbtqS2RvmHOKnKa_Cjexvjmnj4RvyS3ZRb2V0DhZkYmIzjYB7TBzl5VyGVrK6KKd3cQI8D5lyRF6RM9SzoUp9=w530-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Hotel An Khang\n \nHotel An Khang\n3,8(70)\nKhách sạn 3 sao\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nWi-Fi",
+                        "url":  "https://www.google.com/maps/place/Hotel+An+Khang/data=!4m11!3m10!1s0x31a017fa5c366b8f:0x23d8c40cc869f692!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9378282!4d106.3288563!16s%2Fg%2F11h8jwf1fw!19sChIJj2s2XPoXoDERkvZpyAzE2CM?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Nhà Nghỉ Mai Hương - Giá rẻ tại Trà Vinh",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 85 Sơn Thông, Khóm 10, Trà Vinh, Vĩnh Long 84000, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0985121790",
+                                           "label":  "Số điện thoại: +84 985 121 790 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W8CM+M2 Trà Vinh, Vĩnh Long, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/grass-cs/AABkmLdPnaox7V6G6jt4BE2FLj6EpKSEZev8ssLEqQEig8boiKwRGtsxx32pHSqFtXW1TK7x-BBaKJtw2RpyyceYpjr_BiMeQfj-2SDQn4t4z0lFdTuDKmMTa_Ifj5buMIlSimQ3NkdqXA=w408-h306-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ShiKbcujwlhpLmqEq4Gwj9nrMHlFaIwo6A70ZLLHGaxYQZwOrgyDNLaExR60ngi3-4XFBacGvKBlN_-MHPqMc5RnzkYzpOKth5CsSg-pphpGvTA-4n-7vHZ5tx5acL1kDVDkg7GA=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QsvtEVcxYlcINCwJjIZGGBegG-2xmBHdus6q6hBVlLObjh-Oayxk1FiEDKVyMhuS0VGy8h2o2AuEa0Pp6Jqsfn1FLEv8WTM80sqFDMeZDQXR8c1oFecaFSL4isB5xJ12ljt9X399PPHVA=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhSqvW8yPUTOZmYMVxYlO7I2K1nfBz1LAUteMC4ChE352mowdEdbGR_okLvdyFTxKbvO0U7XgGsiBnKbQ-oGViwumWjzENQl-3vIufSVvgZEi9CYb337NSg4IzeYU5LhSlkwYjq5_uot0_=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q0iAWT67yqPc_q-YTUYkrGf3KwtC6utxUfYsfoc9bYRrPsiB7PDVZccbF2IK1DJijmvopDbwEjao3D1zqnfGgZSeMvgLvap2cLgafMOPEo5oM2gRnIhjQvmUo2t8sM56Bnq555ag=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXDJPNtEUf9lX94EB6faNgRLZtFvEmbg54fRQCIgYfjXsxVmuS5P8BOd82YucDK-IXb5vV-q9D6ZaXaQsg23tmQUrAPTgBPIuk1piw0_I8sv7NfnGKCAsiEbKaPUBIGes4Onwjg7uv9a8=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R-l0WZtttzdGo9Yi1ddXwD6i7AjKfuBK1NA7WjbGBZyqqzDJ0wBGJbkvSbLdNGDsCIiq-imyyfPS_W5wj8d8hb2xZm7Rk6LYSSp9vPFD_zGaSsq6uMT3JAEEXM2FiYoJKmJK0R=w475-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T2cusdRBrNF35GghcJT9x3qVhTvyzPG843JRcARFQ3pRrX7ibhaSyfR26h7zgttIax9vJBx0Cl1so4hWtCBVXOjlsCf24ukhN_O0g3teQuFc0T92pAVoXZKGah_yITZJ2axqeBQQ=w397-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Nhà Nghỉ Mai Hương - Giá rẻ tại Trà Vinh\n \nNhà Nghỉ Mai Hương - Giá rẻ tại Trà Vinh\n4,6(100)\nKhách sạn\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nBữa sáng",
+                        "url":  "https://www.google.com/maps/place/Nh%C3%A0+Ngh%E1%BB%89+Mai+H%C6%B0%C6%A1ng+-+Gi%C3%A1+r%E1%BA%BB+t%E1%BA%A1i+Tr%C3%A0+Vinh/data=!4m11!3m10!1s0x31a0175613b8db83:0x3b3c32277898a95b!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9217102!4d106.3325137!16s%2Fg%2F11vl2p0lcb!19sChIJg9u4E1YXoDERW6mYeCcyPDs?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Bungalow Ven Sông",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 309A Đ. Trương Văn Kĩnh, Long Đức, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0962490878",
+                                           "label":  "Số điện thoại: +84 962 490 878 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: X82C+MJ Long Đức, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RkrdSVR-YK0nwn1egpdXF3K2lfC-BqLuORKmOmVdAVPq5uRecB9lSMcCdHxMIatCDa9H0VSrP6c2zIBAqUgcKaWOAMyc-zhvzIW5pwde2DOWVkaFBojPgEI90zhWvOR2JgJEN4mJEclcE=w446-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLP9uNUh4lpRmQqtvKTTKdN8AI3EimYx06gmaAoI73hE9gVIRvbTvfoxtjG1JMplxgI18ZTEei9eoehNEuiKLnErFCtJsqeBgvxG4jzuoqk0MIoIZ5Rxp8pHcIqxUsujiGgYh170aErek=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sqs6IaZugjKr0XE8NPp82Pq9Q2trnHxt0ru_PtM2VvZ7ZcVHsusq4_CCSK-ZYw6bQMDSBCzqq9tnGTIOoa_fU2n5azyGXrX2yB6DiXPGeL2b2aH8opGFyT1e-MKzv4SPB98CzEcGLl-EKO=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3uiMlw0xH1Epq5ZGCN5gc1fPftioJ5JK3PeNskDQ7r9i7w_UXeT2ftlt3jkbxOOZUwJHzx1ADR5fASnSK_aK7GaFqLoTnkKS_O5u6TAZPiUGs39lfkEfcDqHoDnR9fp6pBuWNP9GpWGUH=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R2qoedFt0xj6YEsV_x9_5OV0atbLTqhN31mi58zKTeC3v0RgU0DBj_ziYw72AgOZ6_VmRWb4q4NOD0ttOA9U0lOj4u7E5VUdWUS0AD56mJ4m0gANIrWoIP7Yn5ULVad5bc9mjaTghnEpE=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QcLhZnVc9ojHzfCnLTfu6TyxdEPh-70LMxo0-h4zTuP1Hv5SL-Wrtn99KC9D0snN7q2vf5VMwEHqgAd3acBw-Fm8Rr0A5vqoZnwYA16dSda6rmGMzNvUm-bIF9LIkuvqSRQPUUfa1ei8uP=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPQZFgBLmM7EWQZoejB09-nT2FdOFPaW1mMAal45JhTDSw6zeHzmnHy7FDItfaOryNulIxAyGKyILDT6xGJ3cwUhfIoYKChc-iWx5oqCGB6UlFpRZbA015iHzMd-4JBX0stcyCPYQSXroq=w446-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3nXQbXeas0OgGbA9kLPTp3eOvu4DDqdqpyglry6x7gqRvmvxLQ7BcIx79W7x9Hdxr0SKstjtSoJdg_X1jVKd7uGDPJjtS1Pf2opLxOnRLjKvR29jpfNsIjuQwssN9EfPweJrIy8zOLvs=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RHZoDRyMPiliL1fClZOoMw-DWlsv8zhRWFmOyT0w-bofPiJFOBYBYmpzaC4h823dfV3PVqZeJjUTa2fjS6qasZSIHObmhzjCeWALrp-Ige1o_DcW6c--srRxKaZ42d6n1DETukIFxBwMHJ=w446-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Bungalow Ven Sông\n \nBungalow Ven Sông\n4,3(69)\nKhách sạn\n \n\nBể bơi\n\nĐỗ xe miễn phí\n\nBữa sáng miễn phí\n\nWi-Fi miễn phí",
+                        "url":  "https://www.google.com/maps/place/Bungalow+Ven+S%C3%B4ng/data=!4m11!3m10!1s0x31a0110005e5411b:0xa31798c1eb912751!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9516475!4d106.3216212!16s%2Fg%2F11x354qwrp!19sChIJG0HlBQARoDERUSeR68GYF6M?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Khách Sạn Lưu Luyến",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 552 Võ Nguyên Giáp, Khóm 9, Nguyệt Hóa, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:02943842306",
+                                           "label":  "Số điện thoại: +84 294 3842 306 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: W899+3X Nguyệt Hóa, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/grass-cs/AABkmLcE1yhoAQRmAnpDlariWSfJp3XdTE5IIrR1YfeD4Q5MIp7XjGhdygEicOAQJNxaHu-m6yrgE7y8ek_o2FRY97W4lYYAeeaqhs27Kn9nGycKtUQPI1pGapxBK1vCGz0WszZ8P4B7=w408-h305-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RgAwgbQ94XksntoGYCtpP2ceN0jbH2osqr_MR3R5ZWVZm2iGSL8OKAAxdC11kUZlyw_OuPzGCjVLU7TR11EZQqpiDnYN4XMLEc71MxlbyICXLnfm5vLReXD6KgvFUuc9TymunJ=w398-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5aonLNEGzlAGRAfdmp81wNGmZJYl9nS9kMoXkQEPNlVG7shI0y0ogd71aZuSR35i3ecdmnTE1qbu7IhlgF4RGVguvwtZy2W2XdnYbO9kdhVuOQN41e_5XjWqhAb4MlOKd4WBc=w530-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SfUx1xOKLVs9UmDpPz2H2639tpbs4ZEuaBZLG0s9lVUlVRzorEjTdcJor-v7VLgz398758dfyi0J7KjaPOf9Ki6J0vfdRZpyw3giqc8nSpRFk6bqGyU8EbdJPrkB-ONgQ4flo=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TX1lbet62JXOBAM-T9YegvyCTMjsiAvOjU2UCfrg9P5uVoVJNoGm8_nwezhh8a6X7ygpnYOTAm7P8ha6maMibY8su-4j6DqrwRxZhvswY2EYOPKrteiqbrOXXqw_3OKKxN0Faq=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6ozBRl4pbKHIiLBN_zX9sNJSOL9faEsV4ep-Ns7zjlCPTFLA1keRwX8fspocDn5evkVZMFt04EwVHPgfwU8DmJEhT7uJplOcEnrVhIU-cS1eyd1GA-4BPjw40d_kgGi98A7Mg=w529-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RbOckLkYnoqpZ73LiH9pgiYeO9HYMLu5ruI9RgBdKOUoIvKF8sF_SkVJMgJ6gfUUyBjqyjUps7hNeGQ5GKdBti5rhK3b1cyszdtgQ7Ct5l0U8NyqSmC6PyzBZsWpVHmxLgqVNq=w224-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Khách Sạn Lưu Luyến\n \nKhách Sạn Lưu Luyến\n3,5(53)\nKhách sạn\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nWi-Fi",
+                        "url":  "https://www.google.com/maps/place/Kh%C3%A1ch+S%E1%BA%A1n+L%C6%B0u+Luy%E1%BA%BFn/data=!4m11!3m10!1s0x31a017406c508ea3:0x9058f7b0b0afd15c!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9176585!4d106.3199046!16s%2Fg%2F1tdms3fk!19sChIJo45QbEAXoDERXNGvsLD3WJA?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "buttons":  [
+
+                                   ],
+                       "images":  [
+
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Minh Ngoc Motel\n \nMinh Ngoc Motel\n3,8(59)\nKhách sạn 3 sao\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nCó điều hòa nhiệt độ\n\nWi-Fi",
+                        "url":  "https://www.google.com/maps/place/Minh+Ngoc+Motel/data=!4m11!3m10!1s0x31a0171092dbf75f:0x65b9a1463250282f!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9122464!4d106.3110015!16s%2Fg%2F11d_yyh6bf!19sChIJX_fbkhAXoDERLyhQMkahuWU?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "buttons":  [
+
+                                   ],
+                       "images":  [
+
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Nhà Nghỉ KIM ÁNH KIM\n \nNhà Nghỉ KIM ÁNH KIM\n3,5(105)\nKhách sạn",
+                        "url":  "https://www.google.com/maps/place/Nh%C3%A0+Ngh%E1%BB%89+KIM+%C3%81NH+KIM/data=!4m11!3m10!1s0x31a017d20e86b217:0xb37caa8cc90e1877!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9397264!4d106.3313715!16s%2Fg%2F11c1w_wy6f!19sChIJF7KGDtIXoDERdxgOyYyqfLM?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    },
+    {
+        "detail":  {
+                       "name":  "Nhà nghỉ Hoài Hiệp",
+                       "buttons":  [
+                                       {
+                                           "id":  "address",
+                                           "label":  "Địa chỉ: 154 Vũ Đình Liệu, Long Đức, Vĩnh Long, Việt Nam "
+                                       },
+                                       {
+                                           "id":  "phone:tel:0938612979",
+                                           "label":  "Số điện thoại: +84 938 612 979 "
+                                       },
+                                       {
+                                           "id":  "oloc",
+                                           "label":  "Plus code: X87V+3V Long Đức, Trà Vinh, Việt Nam"
+                                       },
+                                       {
+                                           "id":  "history",
+                                           "label":  "Nhật ký của bạn trên Maps"
+                                       }
+                                   ],
+                       "images":  [
+                                      "https://lh3.googleusercontent.com/grass-cs/AABkmLd0vRb4zkEV0aPYCaLH5kp68uaDxSSPoXed0l_wYuYNTP_oG2a-3zOKgxVPcwOdDLjdxZ4f3zXYCeOh_IJ5fReOjm3_oq8Utd21AHAno6Mlf-EBeRyK0rC6F9WLzr3TBW1mlZso=w408-h306-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDhgy1kbLdlbnpudyAXDq_JMABgQPCSGogr-AR4XYSbyZVoyybRUgv_Tn_big6MN5UbLt7bt_wZlWY8J-eu80xoZPjUxQw8AiZAz6Y93y-zxDVcObrBnucfd0Jx1Re_p-ElMZQ=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNZ0KvLzbdRCEuW6ySxdAdVMW7WL8rF_AGHYbJ297drzrPwwZwnmZFmP6E-iZoED_AnyeHkh2nVSwjbWePgde9vBvL3vH9diFSToZlkKTCxMIH4cCWML014dF6M2Ylksb_Ov9_VA=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QI3JZ5As3nwW6fwnzyQJ7Z0UFphY24rLzD4DZxpFCuppgHN4hkA2FGNim1mpy4Bq0ZW8jqBwlS1XUO8nJ4ctIPttHEdP_dSYL5HZcGIThR6vzdRs0z6ELbkVtatM_oIRTlPuaXfw=w224-h398-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SRoX9tu12K7VBk6ZYtd3FyHd8k4DHuj80PGj9hGlr0qm1uSbpXw-GC47ROPd5jOKmAqe85XcijyjRnL3kvYeNTT6aqpoY7CdkZrVyCHUB1r6uByONzU1Nna8kwVKIqjrmu95yX=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QICybEh3_ujUoj38LRCvf_N0b4EqDz3nAh7sc2pIHb0tF8L61nTg40Dgo2gIXIdX0esKfMMXXnWpAqcZe18BQBdwU2djW2yPuaGYNqkUP0qaeJeC6u6aj9ILSxcezlVwTkP4_yjg=w224-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SffOsB09v9PAqZ43kebOk79Q_W0NKtVwEidLxgW3-THcAo_qLxqWLtcglDZFbGjaWagoIdekJmXpjtNy7xDeCXp6EyF3R0CYVC7ilA1H7CjXEwjuaq0iiI1lIWV-TFpnjz1z9yCg=w397-h298-k-no",
+                                      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEgRca3Y3Qq7pm5HJ-axdSpiVu-MKH_kURaQ4Ibnruxg6NTB_2VvcJYjngt81HbkWOEXO0Kdkzp_3rC6Smm3pqE2jhXmvPotkyZiuO1THWRb-FK2VqfbWDMe719hh5T4OG1Itdcw=w224-h298-k-no"
+                                  ]
+                   },
+        "listing":  {
+                        "text":  "Nhà nghỉ Hoài Hiệp\n \nNhà nghỉ Hoài Hiệp\n4,1(105)\nKhách sạn\n \n\nĐỗ xe miễn phí\n\nWi-Fi miễn phí\n\nWi-Fi",
+                        "url":  "https://www.google.com/maps/place/Nha%CC%80+nghi%CC%89+Ho%C3%A0i+Hi%C3%AA%CC%A3p/data=!4m11!3m10!1s0x31a0109fbd6aaaa9:0xec888ef053cfd359!5m3!1s2026-11-23!4m1!1i2!8m2!3d9.9626987!4d106.3447104!16s%2Fg%2F11c2pbfd0j!19sChIJqapqvZ8QoDERWdPPU_COiOw?authuser=0\u0026hl=vi\u0026g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD\u0026rclk=1"
+                    }
+    }
+]

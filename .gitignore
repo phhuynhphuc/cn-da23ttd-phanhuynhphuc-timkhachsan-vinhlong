@@ -1,6 +1,9 @@
 # Kilo local workspace state
 .kilo/
 /kilo.json
+.claude/
+.taste-skill/
+.orca/
 
 # Duplicate source copy; canonical proposal is in thesis/doc/
 /110123159_PhanHuynhPhuc_DecuongCN.docx
@@ -10,6 +13,8 @@
 .env.*
 !.env.example
 config/local.php
+*.pem
+*.key
 
 # Runtime data and generated uploads
 storage/
@@ -26,3 +31,11 @@ Thumbs.db
 *.log
 *.tmp
 *.cache
+__pycache__/
+*.pyc
+~$*
+*.bak
+*.zip
+
+# Local snapshots of production or development databases
+/database/backups/

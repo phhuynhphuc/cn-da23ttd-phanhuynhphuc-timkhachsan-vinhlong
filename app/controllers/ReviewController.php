@@ -9,21 +9,21 @@ class ReviewController
         csrf_check();
 
         $ksId    = (int)($_POST['ks_id'] ?? 0);
-        $diem    = (int)($_POST['diem'] ?? 0);
-        $noiDung = trim($_POST['noi_dung'] ?? '');
+        $diem    = filter_var($_POST['diem'] ?? null, FILTER_VALIDATE_INT);
+        $noiDung = is_string($_POST['noi_dung'] ?? null) ? trim($_POST['noi_dung']) : '';
 
         $ksModel  = new KhachSanModel();
         $ks       = $ksModel->timTheoId($ksId);
-        if (!$ks) redirect('/index.php');
+        if (!$ks || !$ks['hien_thi'] || ($ks['thong_tin_trang_thai'] ?? '') !== 'da_xac_minh') redirect('/index.php?page=search');
 
         $dgModel = new DanhGiaModel();
 
-        if ($diem < 1 || $diem > 5 || strlen($noiDung) < 10 || strlen($noiDung) > 1000) {
+        $doDaiNoiDung = mb_strlen($noiDung, 'UTF-8');
+        if ($diem === false || $diem < 1 || $diem > 5 || $doDaiNoiDung < 10 || $doDaiNoiDung > 1000) {
             flash('error', 'Nội dung đánh giá không hợp lệ (10–1000 ký tự, điểm 1–5).');
-        } elseif ($dgModel->daDanhGia($ksId, (int)auth()['id'])) {
+        } elseif (!$dgModel->them($ksId, (int)auth()['id'], $diem, $noiDung)) {
             flash('error', 'Bạn đã đánh giá khách sạn này rồi.');
         } else {
-            $dgModel->them($ksId, (int)auth()['id'], $diem, $noiDung);
             flash('success', 'Cảm ơn! Đánh giá của bạn đang chờ kiểm duyệt.');
         }
 

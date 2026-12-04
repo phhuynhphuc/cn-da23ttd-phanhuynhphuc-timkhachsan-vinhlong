@@ -8,16 +8,26 @@ require_once APP . '/models/DanhGiaModel.php';
 require_once APP . '/models/NguoiDungModel.php';
 
 // --- Routing ---
-$page = trim($_GET['page'] ?? 'home');
+$requestedPage = $_GET['page'] ?? 'home';
+if (!is_string($requestedPage)) {
+    http_response_code(400);
+    exit('Tham số trang không hợp lệ.');
+}
+$page = trim($requestedPage);
 $page = preg_replace('/[^a-z0-9_]/', '', strtolower($page));
 
 $routes = [
     'home'           => 'HomeController',
+    'explore'        => 'HomeController',
     'search'         => 'SearchController',
     'hotel'          => 'HotelController',
+    'stay_chat'      => 'StayChatController',
     'login'          => 'AuthController',
+    'forgot_password' => 'RecoveryController',
+    'recovery_phone'  => 'RecoveryController',
     'register'       => 'AuthController',
     'logout'         => 'AuthController',
+    'profile'        => 'AuthController',
     'review'         => 'ReviewController',
     'admin'          => 'AdminController',
     'admin_hotel'    => 'AdminController',
@@ -36,9 +46,13 @@ require_once APP . "/controllers/{$controllerName}.php";
 
 $ctrl = new $controllerName();
 $action = match($page) {
+    'explore'       => 'explore',
     'login'         => 'login',
+    'forgot_password' => 'forgotPassword',
+    'recovery_phone'  => 'recoveryPhone',
     'register'      => 'register',
     'logout'        => 'logout',
+    'profile'       => 'profile',
     'hotel'         => 'detail',
     'search'        => 'index',
     'review'        => 'store',

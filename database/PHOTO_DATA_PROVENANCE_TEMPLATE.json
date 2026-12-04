@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "notice": "Template only. Entries record source references and local file mappings; they do not verify hotel identity, photo ownership, licensing, or factual accuracy.",
+  "source_files": [],
+  "photos": [
+    {
+      "record_key": "",
+      "source_url": "",
+      "local_path": "",
+      "relationship": "downloaded_or_mapped",
+      "verification_status": "unverified",
+      "license": "unknown",
+      "checked_at": null,
+      "notes": ""
+    }
+  ]
+}

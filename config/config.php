@@ -8,7 +8,7 @@ return [
         'charset' => 'utf8mb4',
     ],
     'app' => [
-        'name'     => 'KháchSạn Vĩnh Long',
+        'name'     => 'VinhLongStay',
         'base_url' => '',
         'debug'    => false,
     ],

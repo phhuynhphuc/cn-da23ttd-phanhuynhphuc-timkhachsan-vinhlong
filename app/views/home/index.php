@@ -1,169 +1,50 @@
-<?php
-$pageTitle = 'Trang chủ';
-require APP . '/views/layouts/header.php';
-?>
-
-<!-- Hero -->
-<section class="hero-section text-white">
-  <div class="container">
-    <div class="row align-items-center">
-      <div class="col-lg-6">
-        <p class="text-warning fw-bold mb-1" style="letter-spacing:2px;font-size:.85rem">VĨNH LONG · ĐỒNG BẰNG SÔNG CỬU LONG</p>
-        <h1 class="text-white mb-3">Tìm <span class="text-warning">chỗ nghỉ lý tưởng</span><br>tại Vĩnh Long</h1>
-        <p class="text-white-75 mb-0">Khách sạn, homestay, resort – tất cả trên một nền tảng. Gợi ý phù hợp với nhu cầu của bạn.</p>
-        <div class="d-flex gap-4 mt-3 hero-stats">
-          <span class="text-white"><strong class="text-warning"><?= count($noiBat) ?>+</strong> cơ sở lưu trú</span>
-          <span class="text-white"><strong class="text-warning">6</strong> khu vực</span>
-          <span class="text-white"><strong class="text-warning">4</strong> loại hình</span>
-        </div>
-      </div>
-      <div class="col-lg-6 mt-4 mt-lg-0">
-        <div class="hero-search-box">
-          <form action="<?= e(BASE_URL) ?>/index.php" method="get">
-            <input type="hidden" name="page" value="search">
-            <div class="row g-2">
-              <div class="col-12">
-                <div class="input-group">
-                  <span class="input-group-text border-0 bg-light"><i class="bi bi-search text-primary"></i></span>
-                  <input type="text" name="q" class="form-control border-0 bg-light ps-0" placeholder="Tên khách sạn, homestay, khu vực..." value="<?= e($_GET['q'] ?? '') ?>">
-                </div>
-              </div>
-              <div class="col-6">
-                <select name="khu_vuc" class="form-select">
-                  <option value="">Tất cả khu vực</option>
-                  <?php foreach ($khuVuc as $kv): ?>
-                    <option value="<?= $kv['id'] ?>"><?= e($kv['ten']) ?></option>
-                  <?php endforeach; ?>
-                </select>
-              </div>
-              <div class="col-6">
-                <select name="loai_hinh" class="form-select">
-                  <option value="">Tất cả loại hình</option>
-                  <?php foreach ($loaiHinh as $lh): ?>
-                    <option value="<?= $lh['id'] ?>"><?= e($lh['icon']) ?> <?= e($lh['ten']) ?></option>
-                  <?php endforeach; ?>
-                </select>
-              </div>
-              <div class="col-12">
-                <button type="submit" class="btn btn-primary w-100 fw-bold py-2">
-                  <i class="bi bi-search me-2"></i>Tìm kiếm khách sạn
-                </button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
+<?php $pageTitle = 'Gợi ý khách sạn'; require APP . '/views/layouts/header.php'; ?>
+<script defer src="<?= e(BASE_URL) ?>/assets/js/destination-explorer.js?v=5" data-app-name="<?= e(APP_NAME) ?>"></script>
+<main>
+  <section class="province-hero" aria-labelledby="province-title">
+    <img class="province-hero__image" src="assets/destinations/hero-garden-house.webp" alt="Ngôi nhà gỗ giữa vườn cây trái bên dòng kênh miền Tây" fetchpriority="high">
+    <div class="province-hero__shade"></div>
+    <div class="container province-hero__content">
+      <h1 id="province-title">Gợi ý khách sạn<br><em>ở miền Tây</em></h1>
+      <p>Tìm khách sạn, homestay và resort tại Vĩnh Long, Trà Vinh, Bến Tre.</p>
+      <div class="province-hero__actions"><a class="btn btn-primary" href="#stays">Xem gợi ý <i class="bi bi-arrow-down ms-2"></i></a><a class="province-hero__map" href="#destinations">Chọn theo điểm đến</a></div>
     </div>
-  </div>
-</section>
-
-<!-- Danh mục nhanh -->
-<section class="py-5 bg-white">
-  <div class="container">
-    <div class="section-heading text-center">
-      <span class="eyebrow">KHÁM PHÁ THEO PHONG CÁCH</span>
-      <h2>Chọn loại hình lưu trú</h2>
-    </div>
-    <div class="row g-3 justify-content-center">
-      <?php
-      $cats = [
-        ['icon'=>'🏨','name'=>'Khách sạn','id'=>1],
-        ['icon'=>'🏡','name'=>'Homestay','id'=>2],
-        ['icon'=>'🌴','name'=>'Resort','id'=>3],
-        ['icon'=>'🛏️','name'=>'Nhà nghỉ','id'=>4],
-      ];
-      foreach ($cats as $c): ?>
-      <div class="col-6 col-md-3">
-        <a href="<?= e(BASE_URL) ?>/index.php?page=search&loai_hinh=<?= $c['id'] ?>" class="category-card">
-          <div class="icon"><?= $c['icon'] ?></div>
-          <div class="name"><?= $c['name'] ?></div>
-          <div class="count">Xem ngay →</div>
-        </a>
-      </div>
-      <?php endforeach; ?>
-    </div>
-  </div>
-</section>
-
-<!-- Khách sạn nổi bật -->
-<section class="py-5">
-  <div class="container">
-    <div class="d-flex justify-content-between align-items-end section-heading mb-3">
+    <div class="province-hero__bottom container"><span><i class="bi bi-geo-alt me-2"></i>Nếp nhà miệt vườn · Miền Tây</span></div>
+  </section>
+  <section class="province-intro-scene" aria-labelledby="province-intro-title"><div class="province-intro container">
+    <div><h2 id="province-intro-title">Ở đâu gần<br><em>điểm bạn muốn ghé?</em></h2></div>
+    <div class="province-intro__text"><p>Chọn một điểm trên bản đồ để xem nơi lưu trú xếp theo khoảng cách.</p><a href="#destination-map">Chọn trên bản đồ <i class="bi bi-arrow-down ms-2"></i></a>
+    <form class="stay-finder" method="get" action="<?= e(BASE_URL) ?>/index.php" role="search">
+      <input type="hidden" name="page" value="search">
+      <label for="stay-query">Tên hoặc địa chỉ</label>
       <div>
-        <span class="eyebrow">ĐƯỢC QUAN TÂM NHIỀU</span>
-        <h2 class="mb-0">Cơ sở lưu trú nổi bật</h2>
+        <input id="stay-query" name="q" type="search" placeholder="Ví dụ: Khách sạn Hoa Dừa">
+        <button class="btn btn-primary">Tìm khách sạn</button>
       </div>
-      <a href="<?= e(BASE_URL) ?>/index.php?page=search" class="btn btn-outline-primary btn-sm fw-semibold">Xem tất cả <i class="bi bi-arrow-right"></i></a>
+    </form>
     </div>
-    <div class="row g-4">
-      <?php foreach ($noiBat as $ks): ?>
-      <?php require APP . '/views/hotel/_card.php'; ?>
-      <?php endforeach; ?>
-    </div>
-  </div>
-</section>
-
-<!-- Khu vực nổi bật -->
-<section class="py-5 bg-white">
-  <div class="container">
-    <div class="section-heading text-center">
-      <span class="eyebrow">ĐỊA ĐIỂM ĐẾN</span>
-      <h2>Khám phá khu vực Vĩnh Long</h2>
-    </div>
-    <div class="row g-3">
-      <?php
-      $areas = [
-        ['id'=>1,'img'=>'https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600','desc'=>'Trung tâm ẩm thực, chợ nổi và dịch vụ'],
-        ['id'=>2,'img'=>'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600','desc'=>'Homestay vườn cây bên sông, cù lao An Bình'],
-        ['id'=>3,'img'=>'https://images.unsplash.com/photo-1586611292717-f828b167408c?w=600','desc'=>'Làng gạch gốm trăm năm, du lịch sinh thái'],
-        ['id'=>4,'img'=>'https://images.unsplash.com/photo-1444201983204-c43cbd584d93?w=600','desc'=>'Cầu Mỹ Thuận, ẩm thực miền Tây đặc sắc'],
-      ];
-      foreach ($areas as $i => $ar):
-        $kv = $khuVuc[$i] ?? null;
-        if (!$kv) continue;
-      ?>
-      <div class="col-6 col-lg-3">
-        <a href="<?= e(BASE_URL) ?>/index.php?page=search&khu_vuc=<?= $kv['id'] ?>" class="destination-tile d-block text-decoration-none">
-          <img src="<?= e($ar['img']) ?>" alt="<?= e($kv['ten']) ?>" class="destination-image" loading="lazy">
-          <div class="position-absolute bottom-0 start-0 end-0 p-3" style="background:linear-gradient(to top,rgba(0,0,0,.7),transparent)">
-            <div class="text-white fw-bold"><?= e($kv['ten']) ?></div>
-            <div class="text-white-50" style="font-size:.78rem"><?= e($ar['desc']) ?></div>
-          </div>
-        </a>
+  </div></section>
+  <section class="province-destinations" id="destinations" aria-labelledby="destination-heading">
+    <div class="container">
+      <div class="province-section-heading"><h2 id="destination-heading">Điểm du lịch</h2></div>
+      <div class="destination-grid">
+        <?php foreach ($destinations as $place): ?>
+        <article class="place-card">
+          <a class="place-card__photo" href="<?= e(BASE_URL) ?>/index.php?page=explore&diem_den=<?= e($place['id']) ?>"><?php if ($place['image']): ?><img src="<?= e($place['image']) ?>" alt="<?= e($place['alt']) ?>" loading="lazy"><?php else: ?><span class="destination-photo-pending"><i class="bi bi-<?= e($place['icon']) ?>" aria-hidden="true"></i><span><?= e($place['region']) ?></span><small>Ảnh điểm đến đang cập nhật</small></span><?php endif; ?><span class="place-card__number"><?= e($place['number']) ?></span><span class="place-card__arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+          <div class="place-card__body"><p class="place-card__category"><?= e($place['category']) ?><?php if (isset($place['region'])): ?> · <?= e($place['region']) ?><?php endif; ?></p><h3><a href="<?= e(BASE_URL) ?>/index.php?page=explore&diem_den=<?= e($place['id']) ?>"><?= e($place['name']) ?></a></h3><p><?= e($place['intro']) ?></p><a class="place-card__stay" href="<?= e(BASE_URL) ?>/index.php?page=search&diem_den=<?= e($place['id']) ?>"><i class="bi bi-buildings me-2"></i>Xem khách sạn gần đây <i class="bi bi-arrow-right ms-1"></i></a></div>
+        </article>
+        <?php endforeach; ?>
       </div>
-      <?php endforeach; ?>
     </div>
+  </section>
+  <section class="province-map-section container" id="destination-map" aria-labelledby="home-explore-heading">
+    <div class="province-section-heading"><h2 id="home-explore-heading">Bản đồ điểm đến</h2></div>
+    <?php $deferDestinationMap = true; require APP . '/views/home/_destination_map.php'; ?>
+  </section>
+  <div class="container" id="stays">
+    <?php require APP . '/views/home/_nearby_stays.php'; ?>
   </div>
-</section>
-
-<!-- Bản đồ -->
-<section class="py-5">
-  <div class="container">
-    <div class="section-heading text-center">
-      <span class="eyebrow">BẢN ĐỒ TƯƠNG TÁC</span>
-      <h2>Vị trí các cơ sở lưu trú</h2>
-      <p class="text-muted">Nhấn vào marker để xem thông tin và giá phòng</p>
-    </div>
-    <div class="map-section">
-      <div id="main-map"></div>
-    </div>
-  </div>
-</section>
-
-<script>
-const mapPoints = <?= json_encode(
-  array_map(fn($p) => [
-    'id'          => (int)$p['id'],
-    'ten'         => $p['ten'],
-    'ten_khu_vuc' => $p['ten_khu_vuc'],
-    'ten_loai_hinh'=> $p['ten_loai_hinh'],
-    'gia_tu'      => (int)$p['gia_tu'],
-    'lat'         => (float)$p['lat'],
-    'lon'         => (float)$p['lon'],
-  ], $markers),
-  JSON_HEX_TAG | JSON_HEX_AMP
-) ?>;
-document.addEventListener('DOMContentLoaded', () => initMap('main-map', mapPoints, 10.2397, 105.9571, 11));
-</script>
-
+  <section class="province-callout container"><i class="bi bi-compass" aria-hidden="true"></i><div><h2>Lọc theo nhu cầu</h2><p>Chọn khu vực, loại hình và tiện ích bạn cần.</p></div><a class="btn btn-primary" href="<?= e(BASE_URL) ?>/index.php?page=search">Tìm khách sạn <i class="bi bi-arrow-right ms-2"></i></a></section>
+  <?php require APP . '/views/home/_destination_credits.php'; ?>
+</main>
 <?php require APP . '/views/layouts/footer.php'; ?>
